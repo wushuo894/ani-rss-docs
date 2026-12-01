@@ -1,5 +1,5 @@
 <template>
-  <div class="ani-home">
+  <div class="ani-home vp-raw">
     <!-- Hero -->
     <section class="hero-section">
       <div class="hero-copy">
@@ -594,6 +594,8 @@ const copyText = async (text, key) => {
 }
 
 .install-panel {
+  min-width: 0;
+  max-width: 100%;
   padding: 1.65rem;
   border: 1px solid var(--ani-border);
   border-radius: 16px;
@@ -606,6 +608,12 @@ const copyText = async (text, key) => {
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   gap: 1.75rem;
   align-items: center;
+}
+
+.install-info,
+.install-visual {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .install-kicker {
@@ -639,6 +647,7 @@ const copyText = async (text, key) => {
   border: 1px solid var(--ani-border);
   font-family: var(--vp-font-family-mono);
   font-size: 0.85em;
+  word-break: break-word;
 }
 
 .install-bullets {
@@ -654,12 +663,15 @@ const copyText = async (text, key) => {
 
 .cmd-stack {
   margin-top: 1.1rem;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.7rem;
 }
 
 .cmd-card {
+  min-width: 0;
+  max-width: 100%;
   border: 1px solid var(--ani-border);
   border-radius: 10px;
   background: var(--ani-surface-subtle);
@@ -670,6 +682,7 @@ const copyText = async (text, key) => {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   padding: 0.42rem 0.75rem;
   border-bottom: 1px solid var(--ani-border);
   font-size: 0.76rem;
@@ -679,8 +692,10 @@ const copyText = async (text, key) => {
 
 .cmd-card pre {
   margin: 0;
+  max-width: 100%;
   padding: 0.68rem 0.85rem;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   font-family: var(--vp-font-family-mono);
   font-size: 0.79rem;
   line-height: 1.55;
@@ -949,6 +964,17 @@ const copyText = async (text, key) => {
   color: var(--vp-c-text-1);
 }
 
+.feature-card,
+.community-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.code-box {
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
 @media (max-width: 900px) {
   .install-grid,
   .feature-grid,
@@ -961,19 +987,130 @@ const copyText = async (text, key) => {
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .ani-home {
-    padding: 2rem 1rem 3rem;
-    gap: 3rem;
+    padding: 1.75rem 1rem 3rem;
+    gap: 2.75rem;
+    overflow-x: clip;
+  }
+
+  .hero-section {
+    gap: 1.75rem;
+  }
+
+  .hero-brand {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+  }
+
+  .hero-brand img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary,
+  .hero-actions .btn-ghost {
+    width: 100%;
+    height: 40px;
+    padding: 0 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .hero-actions .btn-ghost {
+    border-color: var(--ani-border);
+    background: var(--ani-surface);
+  }
+
+  .install-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.25rem;
+    padding: 0.3rem;
+  }
+
+  .install-tab {
+    width: 100%;
+    height: 36px;
+    padding: 0 0.35rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .install-panel {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .install-info h3 {
+    font-size: 1.18rem;
+  }
+
+  .cmd-card pre,
+  .code-box {
+    font-size: 0.74rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  .subtab-bar {
+    flex-wrap: wrap;
+    padding: 0.45rem 0.6rem;
+  }
+
+  .subtab-btn {
+    padding: 0.24rem 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .panel-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .panel-actions .btn-primary,
+  .panel-actions .btn-secondary {
+    width: 100%;
+    padding: 0 0.65rem;
+    font-size: 0.84rem;
   }
 
   .downloaders-bar {
+    padding: 1rem;
     justify-content: center;
     text-align: center;
+    gap: 0.75rem;
   }
 
   .downloaders-list {
+    width: 100%;
     justify-content: center;
+    gap: 0.5rem;
+  }
+
+  .downloader-pill {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.82rem;
+  }
+
+  .feature-card,
+  .community-card {
+    padding: 1.15rem;
+  }
+
+  .sponsor-actions {
+    flex-direction: column;
+    align-items: flex-start;
   }
 }
 </style>

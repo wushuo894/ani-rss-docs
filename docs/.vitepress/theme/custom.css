@@ -65,19 +65,24 @@ html {
   background: var(--vp-c-brand-1) !important;
 }
 
-/* 顶部导航轻毛玻璃 */
-.VPNavBar {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-.VPNavBar:not(.top) .content-body {
-  background-color: color-mix(in srgb, var(--vp-c-bg) 84%, transparent) !important;
+/* 顶部导航：仅在桌面端应用毛玻璃，避免移动端影响 fixed 抽屉菜单定位 */
+@media (min-width: 960px) {
+  .VPNavBar:not(.top) .content-body {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background-color: color-mix(in srgb, var(--vp-c-bg) 86%, transparent) !important;
+  }
 }
 
 .VPNavBarTitle .title {
   font-weight: 700;
   letter-spacing: -0.015em;
+}
+
+/* 首页使用 layout: home 时去除外层容器多余内边距，避免移动端双层挤压 */
+.VPHome .vp-doc.container:has(.ani-home) {
+  padding: 0 !important;
+  max-width: none !important;
 }
 
 /* 搜索按钮精致胶囊 */
@@ -166,9 +171,10 @@ html {
   border-color: var(--ani-border);
 }
 
+/* 保持移动端宽表格可横向滚动，切勿使用 overflow: hidden 截断 */
 .vp-doc table {
-  border-radius: 10px;
-  overflow: hidden;
+  overflow-x: auto;
+  max-width: 100%;
 }
 
 .vp-doc th {
