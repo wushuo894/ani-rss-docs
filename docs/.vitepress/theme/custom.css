@@ -1,52 +1,257 @@
-/* .vitepress/theme/custom.css */
+/* .vitepress/theme/custom.css — ANI-RSS 极简现代 VitePress 主题 */
 
-.vp-doc img {
-    display: inline;
-    margin: 2px !important;
-}
+:root {
+  --vp-font-family-base: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, "Hiragino Sans GB", Arial, sans-serif;
+  --vp-font-family-mono: "SFMono-Regular", "JetBrains Mono", Consolas, ui-monospace, monospace;
 
-@media (min-width: 1000px) {
-    #screenshot {
-        width: 900px;
-    }
-}
+  /* 品牌色：暖珊瑚橙红（呼应 ANI-RSS 图标） */
+  --vp-c-brand-1: #d94e2a;
+  --vp-c-brand-2: #c24120;
+  --vp-c-brand-3: #e86843;
+  --vp-c-brand-soft: rgba(217, 78, 42, 0.1);
 
-* {
-    font-family: "PingFang SC", "Noto Sans SC", "Helvetica Neue", Helvetica, "Hiragino Sans GB", Arial, sans-serif;
+  /* 浅色表面层级 */
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #f7f8fa;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #f3f5f8;
+  --vp-c-divider: rgba(15, 23, 42, 0.085);
+  --vp-c-gutter: rgba(15, 23, 42, 0.085);
+
+  --ani-surface: #ffffff;
+  --ani-surface-subtle: #f7f8fa;
+  --ani-border: rgba(15, 23, 42, 0.085);
+  --ani-border-strong: rgba(15, 23, 42, 0.16);
+  --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+
+  /* 同步 Element Plus 强调色 */
+  --el-color-primary: #d94e2a;
 }
 
 html.dark {
-    --el-fill-color-blank: none;
-    --el-collapse-header-bg-color: none;
-    --el-collapse-content-bg-color: none;
+  --vp-c-brand-1: #f07a56;
+  --vp-c-brand-2: #f59173;
+  --vp-c-brand-3: #e06540;
+  --vp-c-brand-soft: rgba(240, 122, 86, 0.14);
+
+  /* 深色表面层级：细腻炭黑 */
+  --vp-c-bg: #111318;
+  --vp-c-bg-alt: #161920;
+  --vp-c-bg-elv: #1c2028;
+  --vp-c-bg-soft: #1a1e26;
+  --vp-c-divider: rgba(255, 255, 255, 0.085);
+  --vp-c-gutter: rgba(255, 255, 255, 0.085);
+
+  --ani-surface: #171a21;
+  --ani-surface-subtle: #1e222b;
+  --ani-border: rgba(255, 255, 255, 0.09);
+  --ani-border-strong: rgba(255, 255, 255, 0.16);
+  --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+
+  --el-color-primary: #f07a56;
+  --el-fill-color-blank: none;
+  --el-collapse-header-bg-color: none;
+  --el-collapse-content-bg-color: none;
 }
 
-.el-collapse-item__header {
-    width: auto;
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
 }
 
-.el-collapse-item__content {
-    padding-top: 4px;
+/* 顶部进度条与品牌色保持一致 */
+#nprogress .bar {
+  background: var(--vp-c-brand-1) !important;
+}
+
+/* 顶部导航轻毛玻璃 */
+.VPNavBar {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.VPNavBar:not(.top) .content-body {
+  background-color: color-mix(in srgb, var(--vp-c-bg) 84%, transparent) !important;
+}
+
+.VPNavBarTitle .title {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+/* 搜索按钮精致胶囊 */
+.DocSearch-Button {
+  border-radius: 10px !important;
+  border: 1px solid var(--ani-border) !important;
+  background-color: var(--ani-surface-subtle) !important;
+  transition: border-color 0.16s ease, background-color 0.16s ease !important;
+}
+
+.DocSearch-Button:hover {
+  border-color: var(--ani-border-strong) !important;
+}
+
+/* 侧边栏胶囊选中态 */
+.VPSidebarItem.is-link > .item {
+  border-radius: 8px;
+  padding: 0 10px;
+  margin: 1px 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.VPSidebarItem.is-link > .item:hover {
+  background-color: var(--vp-c-bg-soft);
+}
+
+.VPSidebarItem.is-active.is-link > .item {
+  background-color: var(--vp-c-brand-soft);
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  font-weight: 600;
+}
+
+/* 正文排版与细节 */
+.vp-doc h1 {
+  letter-spacing: -0.025em;
+  font-weight: 750;
+}
+
+.vp-doc h2 {
+  letter-spacing: -0.015em;
+  border-top-color: var(--ani-border);
 }
 
 .vp-doc a {
-    text-decoration: none;
+  text-decoration: none;
+  font-weight: 500;
 }
 
+.vp-doc a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vp-doc img {
+  display: inline;
+  margin: 2px !important;
+  border-radius: 10px;
+}
+
+.vp-doc div[class*='language-'] {
+  border: 1px solid var(--ani-border);
+  border-radius: 12px;
+}
+
+.vp-doc .vp-code-group .tabs {
+  border: 1px solid var(--ani-border);
+  border-bottom: none;
+  border-radius: 12px 12px 0 0;
+}
+
+.vp-doc .vp-code-group .blocks div[class*='language-'] {
+  border-radius: 0 0 12px 12px;
+}
+
+/* 提示块与折叠面板圆润细边框 */
+.vp-doc .custom-block {
+  border-radius: 12px;
+  border-width: 1px;
+  padding: 14px 16px;
+}
+
+.vp-doc .custom-block.details {
+  background-color: var(--ani-surface-subtle);
+  border-color: var(--ani-border);
+}
+
+.vp-doc table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.vp-doc th {
+  font-weight: 600;
+  background-color: var(--ani-surface-subtle);
+}
+
+.vp-doc tr {
+  border-top-color: var(--ani-border);
+}
+
+.vp-doc th,
+.vp-doc td {
+  border-color: var(--ani-border);
+}
+
+/* 上一篇 / 下一篇 卡片 */
+.VPDocFooter .pager-link {
+  border-radius: 12px !important;
+  border-color: var(--ani-border) !important;
+  background-color: var(--ani-surface) !important;
+  transition: border-color 0.16s ease, transform 0.16s ease !important;
+}
+
+.VPDocFooter .pager-link:hover {
+  border-color: var(--vp-c-brand-1) !important;
+  transform: translateY(-1px);
+}
+
+/* 深浅模式图片切换 */
 html.dark .light-only {
-    display: none !important;
+  display: none !important;
 }
 
 html:not(.dark) .dark-only {
-    display: none !important;
+  display: none !important;
+}
+
+@media (min-width: 1000px) {
+  #screenshot {
+    width: 900px;
+  }
+}
+
+.el-collapse-item__header {
+  width: auto;
+}
+
+.el-collapse-item__content {
+  padding-top: 4px;
 }
 
 .el-link {
-    vertical-align: baseline;
+  vertical-align: baseline;
 }
 
 .dialog-screenshot {
-    margin: 20px 0 !important;
-    border-radius: 16px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  margin: 20px 0 !important;
+  border-radius: 14px;
+  border: 1px solid var(--ani-border);
+  box-shadow: var(--ani-shadow);
+}
+
+/* 文档底部 Star 引导条 */
+.ani-star-banner {
+  margin-top: 24px;
+  padding: 13px 16px;
+  border: 1px solid var(--ani-border);
+  border-radius: 12px;
+  background-color: var(--ani-surface-subtle);
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.ani-star-banner a {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ani-star-banner a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

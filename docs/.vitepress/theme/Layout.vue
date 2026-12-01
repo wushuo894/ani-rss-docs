@@ -5,17 +5,10 @@
       <el-backtop :right="width > 600 ? 100 : 20" :bottom="100" style="z-index: 20"/>
     </template>
     <template #doc-after>
-      <div style="margin-top: 24px;">
-        <el-alert type="info" show-icon center
-                  :closable="false">
-          <template #title>
-            <p style="text-align: center">
-              如果您觉得这个项目对您有用的话，请考虑在
-              <el-link href="https://github.com/wushuo894/ani-rss" target="_blank">GitHub</el-link>
-              上点个 Star！
-            </p>
-          </template>
-        </el-alert>
+      <div class="ani-star-banner">
+        如果您觉得这个项目对您有帮助，欢迎在
+        <a href="https://github.com/wushuo894/ani-rss" target="_blank" rel="noopener noreferrer">GitHub</a>
+        上点个 Star 支持持续维护！
       </div>
       <div style="margin-top: 24px;width: 100%;">
         <Giscus
@@ -69,7 +62,9 @@ let changeBarColor = (isDark) => {
   if (!inBrowser) return;
 
   const meta = document.getElementById('themeColorMeta');
-  meta.content = isDark ? '#000000' : '#ffffff';
+  if (meta) {
+    meta.content = isDark ? '#111318' : '#ffffff';
+  }
 }
 
 onMounted(() => {
