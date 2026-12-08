@@ -24,6 +24,11 @@
   --ani-border-strong: rgba(15, 23, 42, 0.16);
   --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
 
+  /* 磨砂透明导航栏与侧边栏 */
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.58);
+  --vp-nav-backdrop-filter: blur(18px) saturate(160%);
+  --vp-sidebar-bg-color: rgba(247, 248, 250, 0.52);
+
   /* 同步 Element Plus 强调色 */
   --el-color-primary: #d94e2a;
 }
@@ -47,6 +52,10 @@ html.dark {
   --ani-border: rgba(255, 255, 255, 0.09);
   --ani-border-strong: rgba(255, 255, 255, 0.16);
   --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+
+  --vp-nav-bg-color: rgba(17, 19, 24, 0.58);
+  --vp-nav-backdrop-filter: blur(18px) saturate(160%);
+  --vp-sidebar-bg-color: rgba(22, 25, 32, 0.52);
 
   --el-color-primary: #f07a56;
   --el-fill-color-blank: none;
@@ -77,19 +86,26 @@ html {
   background-color: transparent !important;
 }
 
-/* 顶部导航：仅在桌面端应用毛玻璃，避免移动端影响 fixed 抽屉菜单定位 */
+/* 顶部导航栏与侧边栏磨砂透明 */
+.VPNavBar::before,
+.VPLocalNav {
+  -webkit-backdrop-filter: var(--vp-nav-backdrop-filter);
+}
+
+.VPSidebar {
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+}
+
 @media (min-width: 960px) {
-  .VPNavBar:not(.top) .content-body,
-  .VPNavBar.has-sidebar .curtain::before {
-    backdrop-filter: blur(14px) saturate(150%);
-    -webkit-backdrop-filter: blur(14px) saturate(150%);
-    background-color: color-mix(in srgb, var(--vp-c-bg) 72%, transparent) !important;
+  .VPSidebar {
+    border-inline-end: 1px solid var(--vp-c-divider);
   }
 
-  .VPSidebar {
-    background-color: color-mix(in srgb, var(--vp-c-bg-alt) 68%, transparent) !important;
-    backdrop-filter: blur(16px) saturate(150%);
-    -webkit-backdrop-filter: blur(16px) saturate(150%);
+  .VPSidebar .curtain {
+    background-color: color-mix(in srgb, var(--vp-c-bg-alt) 24%, transparent);
+    backdrop-filter: blur(16px) saturate(160%);
+    -webkit-backdrop-filter: blur(16px) saturate(160%);
   }
 }
 
