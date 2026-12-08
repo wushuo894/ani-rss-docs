@@ -2,6 +2,7 @@
 <template>
   <Layout>
     <template #layout-bottom>
+      <AuroraBackground />
       <SnowfallEffect />
       <el-backtop :right="width > 600 ? 100 : 20" :bottom="100" style="z-index: 20"/>
     </template>
@@ -37,6 +38,7 @@ import DefaultTheme from "vitepress/theme";
 import {onMounted, watch} from "vue";
 import {inBrowser, useData} from "vitepress";
 import {useWindowSize} from "@vueuse/core";
+import AuroraBackground from "../../components/AuroraBackground.vue";
 import SnowfallEffect from "../../components/SnowfallEffect.vue";
 
 const {isDark, page} = useData();

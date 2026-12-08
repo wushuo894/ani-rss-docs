@@ -18,8 +18,8 @@
   --vp-c-divider: rgba(15, 23, 42, 0.085);
   --vp-c-gutter: rgba(15, 23, 42, 0.085);
 
-  --ani-surface: #ffffff;
-  --ani-surface-subtle: #f7f8fa;
+  --ani-surface: rgba(255, 255, 255, 0.76);
+  --ani-surface-subtle: rgba(247, 248, 250, 0.7);
   --ani-border: rgba(15, 23, 42, 0.085);
   --ani-border-strong: rgba(15, 23, 42, 0.16);
   --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
@@ -42,8 +42,8 @@ html.dark {
   --vp-c-divider: rgba(255, 255, 255, 0.085);
   --vp-c-gutter: rgba(255, 255, 255, 0.085);
 
-  --ani-surface: #171a21;
-  --ani-surface-subtle: #1e222b;
+  --ani-surface: rgba(23, 26, 33, 0.74);
+  --ani-surface-subtle: rgba(30, 34, 43, 0.68);
   --ani-border: rgba(255, 255, 255, 0.09);
   --ani-border-strong: rgba(255, 255, 255, 0.16);
   --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
@@ -65,12 +65,31 @@ html {
   background: var(--vp-c-brand-1) !important;
 }
 
+/* 交互式极光流光背景透出层 */
+.Layout {
+  position: relative;
+  isolation: isolate;
+  background-color: transparent !important;
+}
+
+.VPContent,
+.VPFooter {
+  background-color: transparent !important;
+}
+
 /* 顶部导航：仅在桌面端应用毛玻璃，避免移动端影响 fixed 抽屉菜单定位 */
 @media (min-width: 960px) {
-  .VPNavBar:not(.top) .content-body {
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    background-color: color-mix(in srgb, var(--vp-c-bg) 86%, transparent) !important;
+  .VPNavBar:not(.top) .content-body,
+  .VPNavBar.has-sidebar .curtain::before {
+    backdrop-filter: blur(14px) saturate(150%);
+    -webkit-backdrop-filter: blur(14px) saturate(150%);
+    background-color: color-mix(in srgb, var(--vp-c-bg) 72%, transparent) !important;
+  }
+
+  .VPSidebar {
+    background-color: color-mix(in srgb, var(--vp-c-bg-alt) 68%, transparent) !important;
+    backdrop-filter: blur(16px) saturate(150%);
+    -webkit-backdrop-filter: blur(16px) saturate(150%);
   }
 }
 
