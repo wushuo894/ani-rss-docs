@@ -38,8 +38,8 @@
       <div class="tpl-split">
         <div class="tpl-pane">
           <div class="tpl-pane-head">
-            <span>全局模板（可编辑）</span>
-            <span class="tpl-pane-hint">渠道模板保留 <code>${notification}</code></span>
+            <span>全局模板</span>
+            <span class="tpl-pane-hint">可编辑</span>
           </div>
           <textarea
             ref="textareaRef"
@@ -54,7 +54,7 @@
         <div class="tpl-pane">
           <div class="tpl-pane-head">
             <span>实时渲染预览</span>
-            <span class="tpl-pane-hint">示例番剧：葬送的芙莉莲</span>
+            <span class="tpl-pane-hint">葬送的芙莉莲</span>
           </div>
           <pre class="tpl-preview">{{ renderedPreview }}</pre>
         </div>
@@ -372,7 +372,8 @@ async function copyText(text, key) {
 }
 
 .tpl-event-select select {
-  padding: 0.28rem 0.55rem;
+  height: 32px;
+  padding: 0 0.6rem;
   border-radius: 7px;
   border: 1px solid var(--ani-border-strong);
   background: var(--ani-surface-subtle);
@@ -382,7 +383,10 @@ async function copyText(text, key) {
 }
 
 .tpl-copy-btn {
-  padding: 0.3rem 0.72rem;
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  padding: 0 0.75rem;
   border-radius: 7px;
   border: 1px solid var(--ani-border-strong);
   background: var(--ani-surface-subtle);
@@ -423,10 +427,12 @@ async function copyText(text, key) {
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  padding: 0.5rem 0.9rem;
+  height: 36px;
+  padding: 0 0.9rem;
   border-bottom: 1px solid var(--ani-border);
   font-size: 0.75rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--vp-c-text-2);
   background: var(--ani-surface-subtle);
 }

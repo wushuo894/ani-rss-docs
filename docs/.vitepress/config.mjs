@@ -260,7 +260,7 @@ export default defineConfig({
     },
     vite: {
         ssr: {
-            noExternal: ['element-plus', '@element-plus/icons-vue']
+            noExternal: ['vuetify']
         },
         plugins: [
             compression({

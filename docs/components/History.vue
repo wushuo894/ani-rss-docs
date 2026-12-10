@@ -83,34 +83,36 @@
 
           <details v-if="item.assets.length" class="release-assets" :open="index === 0">
             <summary class="assets-summary">
-              <span>Assets（{{ item.assets.length }} 个文件）</span>
+              <span>附件下载</span>
+              <span class="assets-count-pill">{{ item.assets.length }} 个文件</span>
             </summary>
-            <div class="assets-table-wrap">
-              <table class="assets-table">
-                <thead>
-                  <tr>
-                    <th scope="col">文件名</th>
-                    <th scope="col" class="col-num">大小</th>
-                    <th scope="col" class="col-num">下载次数</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr v-for="asset in item.assets" :key="asset.id || asset.name">
-                    <td>
-                      <a
-                        :href="asset.browser_download_url"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="asset-link"
-                      >
-                        {{ asset.name }}
-                      </a>
-                    </td>
-                    <td class="col-num">{{ formatSize(asset.size) }}</td>
-                    <td class="col-num">{{ asset.download_count.toLocaleString() }}</td>
-                  </tr>
-                </tbody>
-              </table>
+            <div class="assets-list">
+              <a
+                v-for="asset in item.assets"
+                :key="asset.id || asset.name"
+                :href="asset.browser_download_url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="asset-row"
+              >
+                <div class="asset-main">
+                  <span class="asset-icon">
+                    <v-icon :icon="assetIcon(asset.name)" size="18" />
+                  </span>
+                  <span class="asset-name">{{ asset.name }}</span>
+                </div>
+                <div class="asset-meta">
+                  <span class="asset-size">{{ formatSize(asset.size) }}</span>
+                  <span class="asset-downloads" title="下载次数">
+                    <v-icon icon="mdi-download-outline" size="14" />
+                    {{ asset.download_count.toLocaleString() }}
+                  </span>
+                  <span class="asset-dl-btn">
+                    <v-icon icon="mdi-arrow-down-bold-circle-outline" size="16" />
+                    下载
+                  </span>
+                </div>
+              </a>
             </div>
           </details>
         </article>
@@ -178,6 +180,16 @@ const formatSize = (bytes) => {
 const formatDownloads = (assets) => {
   const total = assets.reduce((sum, it) => sum + (it.download_count || 0), 0);
   return total.toLocaleString();
+};
+
+const assetIcon = (name = '') => {
+  const lower = name.toLowerCase();
+  if (lower.endsWith('.jar')) return 'mdi-language-java';
+  if (lower.endsWith('.dmg') || lower.endsWith('.pkg')) return 'mdi-apple';
+  if (lower.endsWith('.exe') || lower.endsWith('.msi')) return 'mdi-microsoft-windows';
+  if (lower.endsWith('.deb') || lower.endsWith('.rpm') || lower.endsWith('.appimage')) return 'mdi-linux';
+  if (lower.endsWith('.zip') || lower.endsWith('.tar.gz') || lower.endsWith('.7z')) return 'mdi-folder-zip-outline';
+  return 'mdi-package-variant-closed';
 };
 
 const loadReleases = async () => {
@@ -498,10 +510,10 @@ onMounted(loadReleases);
 /* Assets 折叠面板 */
 .release-assets {
   margin-top: 1rem;
-  padding: 0.65rem 0.9rem;
   border: 1px solid var(--ani-border);
-  border-radius: 10px;
+  border-radius: 12px;
   background: var(--ani-surface-subtle);
+  overflow: hidden;
 }
 
 .assets-summary {
@@ -509,11 +521,17 @@ onMounted(loadReleases);
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.5rem;
+  padding: 0.7rem 0.95rem;
   font-size: 0.84rem;
-  font-weight: 600;
+  font-weight: 640;
   color: var(--vp-c-text-1);
   user-select: none;
+  transition: background-color 0.15s ease;
+}
+
+.assets-summary:hover {
+  background: rgba(15, 23, 42, 0.03);
 }
 
 .assets-summary::-webkit-details-marker {
@@ -523,6 +541,7 @@ onMounted(loadReleases);
 .assets-summary::before {
   content: '▸';
   color: var(--vp-c-brand-1);
+  font-size: 0.9rem;
   transition: transform 0.16s ease;
 }
 
@@ -530,48 +549,118 @@ onMounted(loadReleases);
   transform: rotate(90deg);
 }
 
-.assets-table-wrap {
-  margin-top: 0.7rem;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+.assets-count-pill {
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+  background: var(--ani-surface);
+  border: 1px solid var(--ani-border);
 }
 
-.assets-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.82rem;
-}
-
-.assets-table th,
-.assets-table td {
-  padding: 0.5rem 0.6rem;
-  text-align: left;
+.assets-list {
+  display: flex;
+  flex-direction: column;
   border-top: 1px solid var(--ani-border);
 }
 
-.assets-table thead th {
-  border-top: none;
-  color: var(--vp-c-text-2);
-  font-weight: 600;
-  white-space: nowrap;
+.asset-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1rem;
+  padding: 0.72rem 0.95rem;
+  text-decoration: none !important;
+  color: inherit;
+  border-bottom: 1px solid var(--ani-border);
+  transition: background-color 0.15s ease;
 }
 
-.asset-link {
+.asset-row:last-child {
+  border-bottom: none;
+}
+
+.asset-row:hover {
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.asset-main {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.asset-icon {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--vp-c-brand-1);
-  text-decoration: none;
+  background: var(--vp-c-brand-soft);
+  border: 1px solid rgba(217, 78, 42, 0.22);
+}
+
+.asset-name {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
   word-break: break-all;
+  transition: color 0.15s ease;
 }
 
-.asset-link:hover {
-  text-decoration: underline;
-  text-underline-offset: 2px;
+.asset-row:hover .asset-name {
+  color: var(--vp-c-brand-1);
 }
 
-.col-num {
-  text-align: right !important;
-  white-space: nowrap;
+.asset-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: none;
+  font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-2);
+}
+
+.asset-size {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.76rem;
+}
+
+.asset-downloads {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.22rem;
+  min-width: 44px;
+  justify-content: flex-end;
+}
+
+.asset-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.22rem 0.62rem;
+  border-radius: 7px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  border: 1px solid rgba(217, 78, 42, 0.22);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.asset-row:hover .asset-dl-btn {
+  background: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+  color: #ffffff;
 }
 
 /* 底部去 GitHub 查看更多 */
@@ -632,5 +721,30 @@ onMounted(loadReleases);
   .more-footer {
     padding: 1.2rem 1rem;
   }
+
+  .asset-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+</style>
+
+<style>
+html.dark .history-page .release-card,
+html.dark .history-page .more-footer,
+html.dark .history-page .state-card,
+html.dark .history-page .skeleton-card {
+  background: rgba(255, 255, 255, 0.045);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark .history-page .release-assets {
+  background: rgba(10, 12, 18, 0.42);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+
+html.dark .history-page .assets-summary:hover,
+html.dark .history-page .asset-row:hover {
+  background: rgba(255, 255, 255, 0.035);
 }
 </style>

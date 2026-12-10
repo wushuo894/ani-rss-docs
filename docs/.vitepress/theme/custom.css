@@ -28,9 +28,6 @@
   --vp-nav-bg-color: rgba(255, 255, 255, 0.58);
   --vp-nav-backdrop-filter: blur(18px) saturate(160%);
   --vp-sidebar-bg-color: rgba(247, 248, 250, 0.52);
-
-  /* 同步 Element Plus 强调色 */
-  --el-color-primary: #d94e2a;
 }
 
 html.dark {
@@ -56,14 +53,10 @@ html.dark {
   --vp-nav-bg-color: rgba(17, 19, 24, 0.58);
   --vp-nav-backdrop-filter: blur(18px) saturate(160%);
   --vp-sidebar-bg-color: rgba(22, 25, 32, 0.52);
-
-  --el-color-primary: #f07a56;
-  --el-fill-color-blank: none;
-  --el-collapse-header-bg-color: none;
-  --el-collapse-content-bg-color: none;
 }
 
 html {
+  overflow-y: auto !important;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   scroll-behavior: smooth;
@@ -102,11 +95,34 @@ html {
     border-inline-end: 1px solid var(--vp-c-divider);
   }
 
+  /*
+   * 常态下完全隐藏遮挡条（零割裂感）；侧边栏滚动时由 Layout.vue 挂上 .is-scrolled，
+   * 遮挡条平滑浮现并用底部羽化遮罩盖住滚到 Logo 下方的条目。
+   */
   .VPSidebar .curtain {
-    background-color: color-mix(in srgb, var(--vp-c-bg-alt) 24%, transparent);
-    backdrop-filter: blur(16px) saturate(160%);
-    -webkit-backdrop-filter: blur(16px) saturate(160%);
+    margin-inline-start: -100vw !important;
+    height: calc(var(--vp-nav-height) + 10px) !important;
+    background-color: var(--ani-curtain-bg) !important;
+    backdrop-filter: blur(12px) saturate(135%) !important;
+    -webkit-backdrop-filter: blur(12px) saturate(135%) !important;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease;
   }
+
+  .VPSidebar.is-scrolled .curtain {
+    opacity: 1;
+  }
+}
+
+:root {
+  --ani-curtain-bg: rgba(247, 248, 250, 0.38);
+}
+
+html.dark {
+  --ani-curtain-bg: rgba(17, 20, 27, 0.36);
 }
 
 .VPNavBarTitle .title {
@@ -252,18 +268,6 @@ html:not(.dark) .dark-only {
   #screenshot {
     width: 900px;
   }
-}
-
-.el-collapse-item__header {
-  width: auto;
-}
-
-.el-collapse-item__content {
-  padding-top: 4px;
-}
-
-.el-link {
-  vertical-align: baseline;
 }
 
 .dialog-screenshot {

@@ -14,7 +14,7 @@
 
 ::: details 做种限制设置
 
-<el-alert title="请勿在 qBittorrent 中设置「做种后删除任务」！" type="warning" :closable="false"/>
+<v-alert title="请勿在 qBittorrent 中设置「做种后删除任务」！" type="warning" variant="tonal" density="compact" class="my-3"/>
 
 建议设置为「停止任务」即可。
 
