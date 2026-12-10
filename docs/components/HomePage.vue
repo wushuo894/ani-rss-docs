@@ -412,6 +412,16 @@ const copyText = async (text, key) => {
   gap: 4.5rem;
 }
 
+.hero-brand,
+.install-tabs,
+.install-panel,
+.downloaders-bar,
+.feature-card,
+.community-card {
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+}
+
 /* Hero */
 .hero-section {
   display: flex;
@@ -1112,5 +1122,34 @@ const copyText = async (text, key) => {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+</style>
+
+<style>
+.ani-home {
+  --ani-surface: rgba(255, 255, 255, 0.48);
+  --ani-surface-subtle: rgba(255, 255, 255, 0.36);
+}
+
+html.dark .ani-home {
+  --ani-surface: rgba(255, 255, 255, 0.055);
+  --ani-surface-subtle: rgba(10, 12, 18, 0.38);
+  --ani-border: rgba(255, 255, 255, 0.11);
+  --ani-border-strong: rgba(255, 255, 255, 0.2);
+  --ani-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+html.dark .ani-home .hero-brand,
+html.dark .ani-home .install-tabs,
+html.dark .ani-home .install-panel,
+html.dark .ani-home .downloaders-bar,
+html.dark .ani-home .feature-card,
+html.dark .ani-home .community-card {
+  box-shadow: var(--ani-shadow);
+}
+
+html.dark .ani-home .feature-card:hover,
+html.dark .ani-home .downloader-pill:hover {
+  background: rgba(255, 255, 255, 0.085);
 }
 </style>

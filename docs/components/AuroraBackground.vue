@@ -71,7 +71,7 @@ onBeforeUnmount(() => {
   <div ref="auroraEl" class="vp-aurora-bg" aria-hidden="true" />
 </template>
 
-<style scoped>
+<style>
 .vp-aurora-bg {
   --aurora-x: 50%;
   --aurora-y: 22%;
@@ -90,7 +90,7 @@ onBeforeUnmount(() => {
   background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
 }
 
-:global(html.dark) .vp-aurora-bg {
+html.dark .vp-aurora-bg {
   background:
     radial-gradient(660px circle at var(--aurora-x) var(--aurora-y), hsla(var(--aurora-hue-a), 90%, 62%, .24), transparent 62%),
     radial-gradient(780px circle at calc(100% - var(--aurora-x)) calc(100% - var(--aurora-y)), hsla(var(--aurora-hue-b), 84%, 60%, .2), transparent 66%),
