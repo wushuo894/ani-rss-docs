@@ -1,302 +1,322 @@
 /* .vitepress/theme/custom.css — ANI-RSS 极简现代 VitePress 主题 */
 
 :root {
-  --vp-font-family-base: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, "Hiragino Sans GB", Arial, sans-serif;
-  --vp-font-family-mono: "SFMono-Regular", "JetBrains Mono", Consolas, ui-monospace, monospace;
+    --vp-font-family-base: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, "Hiragino Sans GB", Arial, sans-serif;
+    --vp-font-family-mono: "SFMono-Regular", "JetBrains Mono", Consolas, ui-monospace, monospace;
 
-  /* 品牌色：暖珊瑚橙红（呼应 ANI-RSS 图标） */
-  --vp-c-brand-1: #d94e2a;
-  --vp-c-brand-2: #c24120;
-  --vp-c-brand-3: #e86843;
-  --vp-c-brand-soft: rgba(217, 78, 42, 0.1);
+    /* 品牌色：暖珊瑚橙红（呼应 ANI-RSS 图标） */
+    --vp-c-brand-1: #d94e2a;
+    --vp-c-brand-2: #c24120;
+    --vp-c-brand-3: #e86843;
+    --vp-c-brand-soft: rgba(217, 78, 42, 0.1);
 
-  /* 浅色表面层级 */
-  --vp-c-bg: #ffffff;
-  --vp-c-bg-alt: #f7f8fa;
-  --vp-c-bg-elv: #ffffff;
-  --vp-c-bg-soft: #f3f5f8;
-  --vp-c-divider: rgba(15, 23, 42, 0.085);
-  --vp-c-gutter: rgba(15, 23, 42, 0.085);
+    /* 浅色表面层级 */
+    --vp-c-bg: #ffffff;
+    --vp-c-bg-alt: #f7f8fa;
+    --vp-c-bg-elv: #ffffff;
+    --vp-c-bg-soft: #f3f5f8;
+    --vp-c-divider: rgba(15, 23, 42, 0.085);
+    --vp-c-gutter: rgba(15, 23, 42, 0.085);
 
-  --ani-surface: rgba(255, 255, 255, 0.76);
-  --ani-surface-subtle: rgba(247, 248, 250, 0.7);
-  --ani-border: rgba(15, 23, 42, 0.085);
-  --ani-border-strong: rgba(15, 23, 42, 0.16);
-  --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+    --ani-surface: rgba(255, 255, 255, 0.76);
+    --ani-surface-subtle: rgba(247, 248, 250, 0.7);
+    --ani-border: rgba(15, 23, 42, 0.085);
+    --ani-border-strong: rgba(15, 23, 42, 0.16);
+    --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
 
-  /* 磨砂透明导航栏与侧边栏 */
-  --vp-nav-bg-color: rgba(255, 255, 255, 0.58);
-  --vp-nav-backdrop-filter: blur(18px) saturate(160%);
-  --vp-sidebar-bg-color: rgba(247, 248, 250, 0.52);
+    /* 磨砂透明导航栏与侧边栏 */
+    --vp-nav-bg-color: rgba(255, 255, 255, 0.3);
+    --vp-nav-backdrop-filter: blur(12px) saturate(140%);
+    --vp-sidebar-bg-color: rgba(247, 248, 250, 0.52);
 }
 
 html.dark {
-  --vp-c-brand-1: #f07a56;
-  --vp-c-brand-2: #f59173;
-  --vp-c-brand-3: #e06540;
-  --vp-c-brand-soft: rgba(240, 122, 86, 0.14);
+    --vp-c-brand-1: #f07a56;
+    --vp-c-brand-2: #f59173;
+    --vp-c-brand-3: #e06540;
+    --vp-c-brand-soft: rgba(240, 122, 86, 0.14);
 
-  /* 深色表面层级：细腻炭黑 */
-  --vp-c-bg: #111318;
-  --vp-c-bg-alt: #161920;
-  --vp-c-bg-elv: #1c2028;
-  --vp-c-bg-soft: #1a1e26;
-  --vp-c-divider: rgba(255, 255, 255, 0.085);
-  --vp-c-gutter: rgba(255, 255, 255, 0.085);
+    /* 深色表面层级：细腻炭黑 */
+    --vp-c-bg: #111318;
+    --vp-c-bg-alt: #161920;
+    --vp-c-bg-elv: #1c2028;
+    --vp-c-bg-soft: #1a1e26;
+    --vp-c-divider: rgba(255, 255, 255, 0.085);
+    --vp-c-gutter: rgba(255, 255, 255, 0.085);
 
-  --ani-surface: rgba(23, 26, 33, 0.74);
-  --ani-surface-subtle: rgba(30, 34, 43, 0.68);
-  --ani-border: rgba(255, 255, 255, 0.09);
-  --ani-border-strong: rgba(255, 255, 255, 0.16);
-  --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+    --ani-surface: rgba(23, 26, 33, 0.74);
+    --ani-surface-subtle: rgba(30, 34, 43, 0.68);
+    --ani-border: rgba(255, 255, 255, 0.09);
+    --ani-border-strong: rgba(255, 255, 255, 0.16);
+    --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
 
-  --vp-nav-bg-color: rgba(17, 19, 24, 0.58);
-  --vp-nav-backdrop-filter: blur(18px) saturate(160%);
-  --vp-sidebar-bg-color: rgba(22, 25, 32, 0.52);
+    --vp-nav-bg-color: rgba(17, 19, 24, 0.26);
+    --vp-nav-backdrop-filter: blur(12px) saturate(140%);
+    --vp-sidebar-bg-color: rgba(22, 25, 32, 0.52);
 }
 
 html {
-  overflow-y: auto !important;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  scroll-behavior: smooth;
+    overflow-y: auto !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
 }
 
 /* 顶部进度条与品牌色保持一致 */
 #nprogress .bar {
-  background: var(--vp-c-brand-1) !important;
+    background: var(--vp-c-brand-1) !important;
 }
 
 /* 交互式极光流光背景透出层 */
 .Layout {
-  position: relative;
-  isolation: isolate;
-  background-color: transparent !important;
+    position: relative;
+    isolation: isolate;
+    background-color: transparent !important;
 }
 
 .VPContent,
 .VPFooter {
-  background-color: transparent !important;
+    background-color: transparent !important;
 }
 
-/* 顶部导航栏与侧边栏磨砂透明 */
+/* 顶部导航栏磨砂透明与侧边栏 */
+.VPNavBar.home::before {
+    mask-image: linear-gradient(to bottom, #000 0%, #000 65%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 65%, transparent 100%);
+}
+
+/* 窄屏首页导航栏本身是透明底，但默认仍带模糊，会把背景点阵糊掉；这里去掉模糊，与宽屏一致 */
+@media (max-width: 959px) {
+    .VPNavBar.home:not(.screen-open)::before {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+}
+
+/* 移动端展开菜单时需要实底保证可读 */
+.VPNavBar.screen-open::before {
+    background-color: var(--vp-c-bg) !important;
+    mask-image: none;
+    -webkit-mask-image: none;
+}
+
 .VPNavBar::before,
 .VPLocalNav {
-  -webkit-backdrop-filter: var(--vp-nav-backdrop-filter);
+    -webkit-backdrop-filter: var(--vp-nav-backdrop-filter);
 }
 
 .VPSidebar {
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
+    backdrop-filter: blur(18px) saturate(160%);
+    -webkit-backdrop-filter: blur(18px) saturate(160%);
 }
 
 @media (min-width: 960px) {
-  .VPSidebar {
-    border-inline-end: 1px solid var(--vp-c-divider);
-  }
+    .VPSidebar {
+        border-inline-end: 1px solid var(--vp-c-divider);
+    }
 
-  /*
-   * 常态下完全隐藏遮挡条（零割裂感）；侧边栏滚动时由 Layout.vue 挂上 .is-scrolled，
-   * 遮挡条平滑浮现并用底部羽化遮罩盖住滚到 Logo 下方的条目。
-   */
-  .VPSidebar .curtain {
-    margin-inline-start: -100vw !important;
-    height: calc(var(--vp-nav-height) + 10px) !important;
-    background-color: var(--ani-curtain-bg) !important;
-    backdrop-filter: blur(12px) saturate(135%) !important;
-    -webkit-backdrop-filter: blur(12px) saturate(135%) !important;
-    mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.18s ease;
-  }
+    /*
+     * 常态下完全隐藏遮挡条（零割裂感）；侧边栏滚动时由 Layout.vue 挂上 .is-scrolled，
+     * 遮挡条平滑浮现并用底部羽化遮罩盖住滚到 Logo 下方的条目。
+     */
+    .VPSidebar .curtain {
+        margin-inline-start: -100vw !important;
+        height: calc(var(--vp-nav-height) + 10px) !important;
+        background-color: var(--ani-curtain-bg) !important;
+        backdrop-filter: blur(12px) saturate(135%) !important;
+        -webkit-backdrop-filter: blur(12px) saturate(135%) !important;
+        mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+        -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 100%);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.18s ease;
+    }
 
-  .VPSidebar.is-scrolled .curtain {
-    opacity: 1;
-  }
+    .VPSidebar.is-scrolled .curtain {
+        opacity: 1;
+    }
 }
 
 :root {
-  --ani-curtain-bg: rgba(247, 248, 250, 0.38);
+    --ani-curtain-bg: rgba(247, 248, 250, 0.38);
 }
 
 html.dark {
-  --ani-curtain-bg: rgba(17, 20, 27, 0.36);
+    --ani-curtain-bg: rgba(17, 20, 27, 0.36);
 }
 
 .VPNavBarTitle .title {
-  font-weight: 700;
-  letter-spacing: -0.015em;
+    font-weight: 700;
+    letter-spacing: -0.015em;
 }
 
 /* 首页使用 layout: home 时去除外层容器多余内边距，避免移动端双层挤压 */
 .VPHome .vp-doc.container:has(.ani-home) {
-  padding: 0 !important;
-  max-width: none !important;
+    padding: 0 !important;
+    max-width: none !important;
 }
 
 /* 搜索按钮精致胶囊 */
 .DocSearch-Button {
-  border-radius: 10px !important;
-  border: 1px solid var(--ani-border) !important;
-  background-color: var(--ani-surface-subtle) !important;
-  transition: border-color 0.16s ease, background-color 0.16s ease !important;
+    border-radius: 10px !important;
+    border: 1px solid var(--ani-border) !important;
+    background-color: var(--ani-surface-subtle) !important;
+    transition: border-color 0.16s ease, background-color 0.16s ease !important;
 }
 
 .DocSearch-Button:hover {
-  border-color: var(--ani-border-strong) !important;
+    border-color: var(--ani-border-strong) !important;
 }
 
 /* 侧边栏胶囊选中态 */
 .VPSidebarItem.is-link > .item {
-  border-radius: 8px;
-  padding: 0 10px;
-  margin: 1px 0;
-  transition: background-color 0.15s ease, color 0.15s ease;
+    border-radius: 8px;
+    padding: 0 10px;
+    margin: 1px 0;
+    transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .VPSidebarItem.is-link > .item:hover {
-  background-color: var(--vp-c-bg-soft);
+    background-color: var(--vp-c-bg-soft);
 }
 
 .VPSidebarItem.is-active.is-link > .item {
-  background-color: var(--vp-c-brand-soft);
+    background-color: var(--vp-c-brand-soft);
 }
 
 .VPSidebarItem.is-active > .item > .link > .text {
-  font-weight: 600;
+    font-weight: 600;
 }
 
 /* 正文排版与细节 */
 .vp-doc h1 {
-  letter-spacing: -0.025em;
-  font-weight: 750;
+    letter-spacing: -0.025em;
+    font-weight: 750;
 }
 
 .vp-doc h2 {
-  letter-spacing: -0.015em;
-  border-top-color: var(--ani-border);
+    letter-spacing: -0.015em;
+    border-top-color: var(--ani-border);
 }
 
 .vp-doc a {
-  text-decoration: none;
-  font-weight: 500;
+    text-decoration: none;
+    font-weight: 500;
 }
 
 .vp-doc a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .vp-doc img {
-  display: inline;
-  margin: 2px !important;
-  border-radius: 10px;
+    display: inline;
+    margin: 2px !important;
+    border-radius: 10px;
 }
 
 .vp-doc div[class*='language-'] {
-  border: 1px solid var(--ani-border);
-  border-radius: 12px;
+    border: 1px solid var(--ani-border);
+    border-radius: 12px;
 }
 
 .vp-doc .vp-code-group .tabs {
-  border: 1px solid var(--ani-border);
-  border-bottom: none;
-  border-radius: 12px 12px 0 0;
+    border: 1px solid var(--ani-border);
+    border-bottom: none;
+    border-radius: 12px 12px 0 0;
 }
 
 .vp-doc .vp-code-group .blocks div[class*='language-'] {
-  border-radius: 0 0 12px 12px;
+    border-radius: 0 0 12px 12px;
 }
 
 /* 提示块与折叠面板圆润细边框 */
 .vp-doc .custom-block {
-  border-radius: 12px;
-  border-width: 1px;
-  padding: 14px 16px;
+    border-radius: 12px;
+    border-width: 1px;
+    padding: 14px 16px;
 }
 
 .vp-doc .custom-block.details {
-  background-color: var(--ani-surface-subtle);
-  border-color: var(--ani-border);
+    background-color: var(--ani-surface-subtle);
+    border-color: var(--ani-border);
 }
 
 /* 保持移动端宽表格可横向滚动，切勿使用 overflow: hidden 截断 */
 .vp-doc table {
-  overflow-x: auto;
-  max-width: 100%;
+    overflow-x: auto;
+    max-width: 100%;
 }
 
 .vp-doc th {
-  font-weight: 600;
-  background-color: var(--ani-surface-subtle);
+    font-weight: 600;
+    background-color: var(--ani-surface-subtle);
 }
 
 .vp-doc tr {
-  border-top-color: var(--ani-border);
+    border-top-color: var(--ani-border);
 }
 
 .vp-doc th,
 .vp-doc td {
-  border-color: var(--ani-border);
+    border-color: var(--ani-border);
 }
 
 /* 上一篇 / 下一篇 卡片 */
 .VPDocFooter .pager-link {
-  border-radius: 12px !important;
-  border-color: var(--ani-border) !important;
-  background-color: var(--ani-surface) !important;
-  transition: border-color 0.16s ease, transform 0.16s ease !important;
+    border-radius: 12px !important;
+    border-color: var(--ani-border) !important;
+    background-color: var(--ani-surface) !important;
+    transition: border-color 0.16s ease, transform 0.16s ease !important;
 }
 
 .VPDocFooter .pager-link:hover {
-  border-color: var(--vp-c-brand-1) !important;
-  transform: translateY(-1px);
+    border-color: var(--vp-c-brand-1) !important;
+    transform: translateY(-1px);
 }
 
 /* 深浅模式图片切换 */
 html.dark .light-only {
-  display: none !important;
+    display: none !important;
 }
 
 html:not(.dark) .dark-only {
-  display: none !important;
+    display: none !important;
 }
 
 @media (min-width: 1000px) {
-  #screenshot {
-    width: 900px;
-  }
+    #screenshot {
+        width: 900px;
+    }
 }
 
 .dialog-screenshot {
-  margin: 20px 0 !important;
-  border-radius: 14px;
-  border: 1px solid var(--ani-border);
-  box-shadow: var(--ani-shadow);
+    margin: 20px 0 !important;
+    border-radius: 14px;
+    border: 1px solid var(--ani-border);
+    box-shadow: var(--ani-shadow);
 }
 
 /* 文档底部 Star 引导条 */
 .ani-star-banner {
-  margin-top: 24px;
-  padding: 13px 16px;
-  border: 1px solid var(--ani-border);
-  border-radius: 12px;
-  background-color: var(--ani-surface-subtle);
-  color: var(--vp-c-text-2);
-  font-size: 14px;
-  text-align: center;
-  line-height: 1.6;
+    margin-top: 24px;
+    padding: 13px 16px;
+    border: 1px solid var(--ani-border);
+    border-radius: 12px;
+    background-color: var(--ani-surface-subtle);
+    color: var(--vp-c-text-2);
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
 }
 
 .ani-star-banner a {
-  color: var(--vp-c-brand-1);
-  font-weight: 600;
-  text-decoration: none;
+    color: var(--vp-c-brand-1);
+    font-weight: 600;
+    text-decoration: none;
 }
 
 .ani-star-banner a:hover {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
