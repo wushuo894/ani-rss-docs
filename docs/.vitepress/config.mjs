@@ -27,67 +27,74 @@ export default defineConfig({
                     {text: '桌面端', link: '/deploy/desktop'},
                     {text: 'Docker 部署', link: '/deploy/docker'},
                     {text: 'Linux 部署', link: '/deploy/linux'},
+                    {text: '参数与环境变量', link: '/args-and-env'},
                 ]
             },
             {
-                text: '功能说明',
+                text: '使用指南',
                 items: [
-                    {text: '参数与变量', link: '/args-and-env'},
                     {text: '添加订阅', link: '/add-rss'},
-                    // 将新增的操作指南放进导航，便于从功能入口直接查阅。
-                    {text: '批量添加', link: '/batch-add'},
+                    {text: '批量添加订阅', link: '/batch-add'},
+                    {text: '自定义集数规则', link: '/custom-episode'},
+                    {text: 'Chrome 订阅助手', link: '/chrome-extension'},
                     {text: '合集下载', link: '/collection'},
                     {text: '视频播放', link: '/play'},
                     {text: 'MCP 工具', link: '/mcp'},
+                ]
+            },
+            {
+                text: '配置说明',
+                items: [
                     {text: '下载设置', link: '/config/download/'},
                     {text: '基本设置', link: '/config/basic/page'},
-                    {text: '代理', link: '/config/proxy'},
-                    {text: '安全', link: '/config/security'},
-                    {text: '通知', link: '/config/notification'},
+                    {text: '代理设置', link: '/config/proxy'},
+                    {text: '安全设置', link: '/config/security'},
+                    {text: '通知设置', link: '/config/notification'},
                 ]
             },
             {
-                text: '参与开发',
+                text: '更多',
                 items: [
-                    {text: '基本流程', link: '/dev/basic'},
-                    {text: '环境配置', link: '/dev/env'},
-                    {text: '开始开发', link: '/dev/start'},
-                    {text: '本地编译', link: '/dev/build'},
+                    {text: '开发与编译', link: '/dev/'},
                     {text: '第三方 WebUI', link: '/dev/webui'},
+                    {text: '常见问题', link: '/faq'},
+                    {text: '忘记密码', link: '/change-the-password'},
+                    {text: '更新历史', link: '/history'},
+                    {text: '关于与其他', link: '/other'},
                 ]
-            },
-            {text: '更新历史', link: '/history'},
-            {text: '常见问题', link: '/faq'}
+            }
         ],
         sidebar: [
-            {text: '快速开始', link: '/start'},
             {
-                text: '部署',
+                text: '入门与部署',
                 items: [
+                    {text: '快速开始', link: '/start'},
                     {text: '桌面端', link: '/deploy/desktop'},
                     {text: 'Docker 部署', link: '/deploy/docker'},
                     {text: 'Linux 部署', link: '/deploy/linux'},
+                    {text: '参数与环境变量', link: '/args-and-env'},
                 ]
             },
             {
-                text: '功能说明',
+                text: '使用指南',
                 items: [
-                    {text: '参数与变量', link: '/args-and-env'},
                     {
                         text: '添加订阅',
                         link: '/add-rss',
                         items: [
                             {text: '批量添加订阅', link: '/batch-add'},
-                            {
-                                text: '自定义集数匹配规则',
-                                link: '/custom-episode'
-                            },
+                            {text: '自定义集数规则', link: '/custom-episode'},
                             {text: 'Chrome 订阅助手', link: '/chrome-extension'}
                         ]
                     },
                     {text: '合集下载', link: '/collection'},
                     {text: '视频播放', link: '/play'},
                     {text: 'MCP 工具', link: '/mcp'},
+                ]
+            },
+            {
+                text: '配置说明',
+                items: [
                     {
                         text: '下载设置',
                         link: '/config/download/',
@@ -97,6 +104,7 @@ export default defineConfig({
                     },
                     {
                         text: '基本设置',
+                        collapsed: false,
                         items: [
                             {text: '页面设置', link: '/config/basic/page'},
                             {text: '添加订阅', link: '/config/basic/add'},
@@ -110,27 +118,25 @@ export default defineConfig({
                             {text: '备份与恢复', link: '/config/basic/backup'},
                         ]
                     },
-                    {text: '代理', link: '/config/proxy'},
-                    {text: '安全', link: '/config/security'},
-                    {text: '通知', link: '/config/notification'}
+                    {text: '代理设置', link: '/config/proxy'},
+                    {text: '安全设置', link: '/config/security'},
+                    {text: '通知设置', link: '/config/notification'}
                 ]
             },
             {
+                text: '参与开发',
                 items: [
-                    {
-                        text: '参与开发',
-                        items: [
-                            {text: '基本流程', link: '/dev/basic'},
-                            {text: '环境配置', link: '/dev/env'},
-                            {text: '开始开发', link: '/dev/start'},
-                            {text: '本地编译', link: '/dev/build'},
-                            {text: '第三方 WebUI', link: '/dev/webui'},
-                        ]
-                    },
+                    {text: '开发与编译', link: '/dev/'},
+                    {text: '第三方 WebUI', link: '/dev/webui'},
+                ]
+            },
+            {
+                text: '支持与更多',
+                items: [
                     {text: '常见问题', link: '/faq'},
-                    {text: '更新历史', link: '/history'},
                     {text: '忘记密码', link: '/change-the-password'},
-                    {text: '其他', link: '/other'}
+                    {text: '更新历史', link: '/history'},
+                    {text: '关于与其他', link: '/other'}
                 ]
             }
         ],
