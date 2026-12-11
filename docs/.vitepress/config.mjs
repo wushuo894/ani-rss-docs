@@ -1,8 +1,7 @@
 import {defineConfig} from 'vitepress'
 import compression from 'vite-plugin-compression'
-import md5 from "md5";
 
-const ts = Date.now().valueOf()
+const SITE_URL = 'https://docs.wushuo.top'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -153,6 +152,17 @@ export default defineConfig({
         search: {
             provider: 'local',
             options: {
+                miniSearch: {
+                    searchOptions: {
+                        fuzzy: 0.2,
+                        prefix: true,
+                        boost: {
+                            title: 4,
+                            titles: 2,
+                            text: 1
+                        }
+                    }
+                },
                 locales: {
                     root: {
                         translations: {
@@ -179,6 +189,8 @@ export default defineConfig({
             next: '下一篇'
         },
         darkModeSwitchLabel: '外观',
+        lightModeSwitchTitle: '切换到浅色模式',
+        darkModeSwitchTitle: '切换到深色模式',
         returnToTopLabel: '返回顶部',
         sidebarMenuLabel: '菜单',
         editLink: {
@@ -201,6 +213,7 @@ export default defineConfig({
             copyright: 'Copyright © 2024-2026 wushuo894'
         },
         notFound: {
+            title: '页面未找到',
             quote: '页面不存在, 将在3秒后自动跳转到首页',
             linkText: '回到首页'
         }
@@ -221,20 +234,28 @@ export default defineConfig({
         ],
         ['link', {rel: 'icon', href: '/favicon.ico'}],
         ['script', {src: 'https://www.googletagmanager.com/gtag/js?id=G-NDNNT54HQM', async: true}],
-        ['script', {src: '/custom.js'}],
+        ['script', {src: '/custom.js', defer: true}],
         ['meta', {name: "theme-color", id: "themeColorMeta", content: "#ffffff"}],
     ],
     transformHead(context) {
-        const {title, description, head} = context;
+        const {title, description, head, pageData} = context;
         const site_name = "ANI-RSS"
-        const image = `https://docs.wushuo.top/ani-rss.webp?ts=${ts}`
+        const image = `${SITE_URL}/ani-rss.webp`
+
+        // 根据页面相对路径生成规范 URL（适配 cleanUrls）
+        const rel = (pageData?.relativePath || '')
+            .replace(/(^|\/)index\.md$/, '$1')
+            .replace(/\.md$/, '')
+        const pageUrl = rel ? `${SITE_URL}/${rel}` : `${SITE_URL}/`
 
         const newHead = [
+            ["link", {rel: "canonical", href: pageUrl}],
+
             // Open Graph
             ["meta", {property: "og:type", content: "website"}],
             ["meta", {property: "og:title", content: title}],
             ["meta", {property: "og:description", content: description}],
-            ["meta", {property: "og:url", content: "https://docs.wushuo.top"}],
+            ["meta", {property: "og:url", content: pageUrl}],
             ["meta", {property: "og:site_name", content: site_name}],
             ["meta", {property: "og:image", content: image}],
             ["meta", {property: "og:image:width", content: "1280"}],
@@ -253,32 +274,39 @@ export default defineConfig({
     lastUpdated: true,
     markdown: {
         image: {
-            lazyLoading: false
-        },
-        anchor: {
-            slugify: (str) => {
-                return md5(str);
-            }
+            lazyLoading: true
         }
     },
     sitemap: {
-        hostname: 'https://docs.wushuo.top'
+        hostname: SITE_URL
     },
     vite: {
         ssr: {
             noExternal: ['vuetify']
         },
+        build: {
+            chunkSizeWarningLimit: 1000,
+            rolldownOptions: {
+                output: {
+                    codeSplitting: {
+                        groups: [
+                            {
+                                name: 'vuetify',
+                                test: /node_modules[\\/]vuetify/,
+                                priority: 20
+                            }
+                        ]
+                    }
+                }
+            }
+        },
         plugins: [
             compression({
-                // 输出压缩日志
-                verbose: true,
-                // 是否禁用压缩
+                // 关闭冗余压缩日志
+                verbose: false,
                 disable: false,
-                // 对超过10KB的文件进行压缩
                 threshold: 10240,
-                // 使用gzip压缩
                 algorithm: 'gzip',
-                // 压缩后文件的扩展名
                 ext: '.gz'
             }),
         ]
