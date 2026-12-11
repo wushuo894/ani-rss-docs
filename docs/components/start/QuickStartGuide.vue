@@ -23,7 +23,7 @@
     <!-- 主内容卡片 -->
     <div class="qs-panel" role="tabpanel">
       <!-- Step 1: 部署并登录 -->
-      <template v-if="activeIdx === 0">
+      <div v-show="activeIdx === 0" class="qs-step-body">
         <div class="qs-head">
           <h3>选择部署方式并登录 Web UI</h3>
           <p>开始前请先准备好可用的下载器（推荐 <strong>qBittorrent</strong>，另支持 Transmission / Aria2）和具备读写权限的媒体目录。</p>
@@ -73,10 +73,10 @@
             </span>
           </div>
         </div>
-      </template>
+      </div>
 
       <!-- Step 2: 接入下载器与路径 -->
-      <template v-else-if="activeIdx === 1">
+      <div v-show="activeIdx === 1" class="qs-step-body">
         <div class="qs-head">
           <h3>连接下载器并配置媒体保存目录</h3>
           <p>进入 <strong>设置 → 下载设置</strong>，以 qBittorrent 为例：先在其设置中开启 WebUI 并生成 <code>qbt_</code> 开头的 API 密钥。</p>
@@ -118,10 +118,10 @@
         <div class="qs-note is-warn">
           <strong>Docker 挂载必须一致：</strong>ANI-RSS 与下载器需使用<strong>相同的容器内路径</strong>挂载同一宿主机媒体目录（例如均将 <code>/volume2/Media</code> 挂载为 <code>/Media</code>），否则重命名、跳过与刮削会失效。测试通过后请点击右上角 <strong>保存</strong>（<a href="/config/download#save-path">更多路径变量</a>）。
         </div>
-      </template>
+      </div>
 
       <!-- Step 3: 添加首个订阅 -->
-      <template v-else-if="activeIdx === 2">
+      <div v-show="activeIdx === 2" class="qs-step-body">
         <div class="qs-head">
           <h3>添加第一部追番订阅</h3>
           <p>建议选一部近期有更新的番剧跑通流程，更多高级筛选见 <a href="/add-rss">添加订阅文档</a>。</p>
@@ -150,10 +150,10 @@
             <p>拉取 RSS 列表内全部剧集；补整季旧番可使用 <a href="/collection">合集下载</a>。</p>
           </div>
         </div>
-      </template>
+      </div>
 
       <!-- Step 4: 验证自动下载 -->
-      <template v-else>
+      <div v-show="activeIdx === 3" class="qs-step-body">
         <div class="qs-head">
           <h3>验证第一次自动下载</h3>
           <p>前往 <strong>设置 → 基本设置 → RSS 设置</strong> 确认 <strong>RSS 开关</strong> 已开启并保存，随后在订阅页点击 <strong>刷新</strong> 立即触发检测。</p>
@@ -191,7 +191,7 @@
             <span>定期备份订阅与配置，迁移设备不丢失</span>
           </a>
         </div>
-      </template>
+      </div>
 
       <!-- 底部翻步栏 -->
       <div class="qs-footer">
