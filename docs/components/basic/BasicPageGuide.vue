@@ -33,7 +33,7 @@
             <span>外观与主题色</span>
             <span class="bp-scope is-local">本地</span>
           </div>
-          <span class="bp-kv-v">支持自动、浅色、深色模式，并可通过主题色选择器自定义界面主色。</span>
+          <span class="bp-kv-v">支持自动、浅色、深色模式，并可通过主题色选择器自定义界面主色；内置<strong>圣诞雪花效果</strong>（支持「自动 <code>12/01 - 01/01</code>」「始终开启」「关闭」）。</span>
         </div>
         <div class="bp-kv-row">
           <div class="bp-kv-k">
@@ -73,16 +73,24 @@
       </div>
 
       <div class="bp-custom-grid">
+        <div class="bp-custom-item is-wide">
+          <div class="bp-custom-top">
+            <strong>在线主题</strong>
+            <span class="bp-scope is-server">服务端 · 一键应用</span>
+          </div>
+          <p>内置在线主题库，支持按标签筛选、搜索、查看作者并一键切换主题（无需手动复制粘贴 CSS）；也支持随时恢复默认主题。</p>
+          <div class="bp-link-row">
+            <a href="https://github.com/wushuo894/ani-rss-css" target="_blank" rel="noopener noreferrer">官方主题仓库 ↗</a>
+            <a href="https://zzzwannasleep.github.io/ani-rss-themes" target="_blank" rel="noopener noreferrer">社区主题站 ↗</a>
+          </div>
+        </div>
+
         <div class="bp-custom-item">
           <div class="bp-custom-top">
             <strong>自定义 CSS</strong>
             <span class="bp-scope is-server">服务端</span>
           </div>
-          <p>调整卡片布局、字号间距、隐藏按钮或应用主题模板。</p>
-          <div class="bp-link-row">
-            <a href="https://github.com/wushuo894/ani-rss-css" target="_blank" rel="noopener noreferrer">官方 CSS 仓库 ↗</a>
-            <a href="https://zzzwannasleep.github.io/ani-rss-themes" target="_blank" rel="noopener noreferrer">社区主题站 ↗</a>
-          </div>
+          <p>支持在内置代码编辑器中微调卡片布局、字号间距或覆盖主题样式。</p>
         </div>
 
         <div class="bp-custom-item">

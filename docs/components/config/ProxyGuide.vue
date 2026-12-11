@@ -24,11 +24,23 @@
         </a>
       </div>
 
-      <div class="px-sub-title">常见需启用代理的场景</div>
+      <div class="px-sub-title">核心配置项</div>
       <div class="px-scene-grid">
-        <div v-for="item in scenes" :key="item.title" class="px-scene-item">
-          <strong>{{ item.title }}</strong>
-          <span>{{ item.desc }}</span>
+        <div class="px-scene-item">
+          <strong>主机 / 端口与鉴权</strong>
+          <span>填写 HTTP 代理主机 IP 与端口（<code>1–65535</code>），如代理需要认证可填写用户名与密码，否则留空。</span>
+        </div>
+        <div class="px-scene-item">
+          <strong>代理域名列表（按域分流）</strong>
+          <span>每行填写一个域名（如 <code>mikanani.me</code>、<code>bgm.tv</code>），仅命中的域名走代理，其余直连。</span>
+        </div>
+        <div class="px-scene-item">
+          <strong>内置连通性测试</strong>
+          <span>支持「测试全部」或单独测速常用站点，直观查看 HTTP 状态码与延迟，也支持自定义添加测速地址。</span>
+        </div>
+        <div class="px-scene-item">
+          <strong>常见适用症状</strong>
+          <span>RSS 获取超时、SSL 握手异常、DNS 解析失败，或 Bangumi / TMDB / Telegram 无法访问。</span>
         </div>
       </div>
 
@@ -45,13 +57,6 @@ const targets = [
   {name: 'Bangumi', role: '评分 / 集数 / 点格子', url: 'https://bgm.tv/'},
   {name: 'TMDB', role: '标题 / 元数据刮削', url: 'https://www.themoviedb.org/'},
   {name: 'Telegram', role: '消息通知推送', url: 'https://telegram.org/'},
-]
-
-const scenes = [
-  {title: 'RSS 获取超时', desc: '拉取订阅源长期超时或间歇性失败'},
-  {title: 'SSL 握手异常', desc: 'HTTPS 建连被干扰或证书握手失败'},
-  {title: 'DNS 解析失败', desc: '默认运营商 DNS 无法正确解析域名'},
-  {title: '外部接口不可达', desc: 'Bangumi / TMDB / Telegram 请求报错'},
 ]
 </script>
 
@@ -180,6 +185,15 @@ const scenes = [
 .px-scene-item span {
   font-size: 12.5px;
   color: var(--px-text-muted);
+}
+
+.px-scene-item code {
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--px-accent-soft);
+  color: var(--px-accent);
+  font-size: 12px;
+  font-family: var(--vp-font-family-mono);
 }
 
 .px-tip {

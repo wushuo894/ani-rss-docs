@@ -45,7 +45,7 @@
       <div class="bo-card-head">
         <div class="bo-head-copy">
           <h3>Emby Webhook（自动点格子）</h3>
-          <p>在 <strong>Emby → 设置 → 通知 → 添加通知</strong> 按下表填写，配合 <a href="/config/basic/bangumi">Bangumi Token</a> 自动同步观看进度。</p>
+          <p>在「其他」顶部可直接点击「<strong>复制 Emby 自动点格子 API</strong>」，再到 <strong>Emby → 设置 → 通知 → 添加通知</strong> 填入，配合 <a href="/config/basic/bangumi">Bangumi Token</a> 自动同步观看进度。</p>
         </div>
         <a href="/config/security#api-key" class="bo-sub-link">获取 API Key →</a>
       </div>
@@ -58,11 +58,11 @@
         <div class="bo-kv-row">
           <span class="bo-kv-k">URL</span>
           <span class="bo-kv-v">
-            <code>http://[IP]:7789/api/embyWebHook?s=[ApiKey]</code>
+            <code>http://[IP]:7789/api/embyWebHook?api-key=[ApiKey]</code>
             <button
               type="button"
               class="bo-copy-btn"
-              @click="copyText('http://[IP]:7789/api/embyWebHook?s=[ApiKey]', 'webhook')"
+              @click="copyText('http://[IP]:7789/api/embyWebHook?api-key=[ApiKey]', 'webhook')"
             >
               {{ copiedKey === 'webhook' ? '已复制' : '复制模板' }}
             </button>
@@ -100,13 +100,13 @@
     <div class="bo-card">
       <div class="bo-card-head">
         <h3>系统与维护设置</h3>
-        <p>日志留存、自动更新、调试排错与启动管理。</p>
+        <p>日志留存、自动更新、调试排错、缓存清理与 JVM 诊断入口。</p>
       </div>
 
       <div class="bo-kv-list">
         <div class="bo-kv-row">
           <span class="bo-kv-k">最大日志条数</span>
-          <span class="bo-kv-v">限制系统保留的日志条数上限，超出后自动清理旧记录。</span>
+          <span class="bo-kv-v">支持选择 <code>128</code> / <code>256</code> / <code>512</code> 条上限，超出后自动清理旧日志。</span>
         </div>
         <div class="bo-kv-row">
           <span class="bo-kv-k">自动更新</span>
@@ -117,8 +117,12 @@
           <span class="bo-kv-v">输出 <code>DEBUG</code> 级日志（含种子解析 JSON 与本地文件比对明细），便于定位集数或过滤异常。</span>
         </div>
         <div class="bo-kv-row">
-          <span class="bo-kv-k">缓存管理 / 开机自启</span>
-          <span class="bo-kv-v">一键清理冗余缓存释放空间；桌面/本机环境可切换「开机自启」，Docker 与系统服务请由容器或 systemd 管理（见 <a href="/start">快速开始</a>）。</span>
+          <span class="bo-kv-k">缓存清理</span>
+          <span class="bo-kv-v">一键清理当前不再使用的临时缓存文件，释放磁盘空间。</span>
+        </div>
+        <div class="bo-kv-row">
+          <span class="bo-kv-k">运行环境与 JVM</span>
+          <span class="bo-kv-v">在 <strong>设置 → 关于</strong> 页面可实时查看堆/非堆内存、线程、GC 与启动参数，并支持「<strong>复制诊断信息</strong>」方便反馈排错。</span>
         </div>
       </div>
     </div>

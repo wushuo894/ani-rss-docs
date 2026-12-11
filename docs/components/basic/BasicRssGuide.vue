@@ -71,7 +71,7 @@
     <div id="back-rss" class="brs-card">
       <div class="brs-card-head">
         <h3>备用 RSS 与自动洗版</h3>
-        <p>主源更新慢时先用备用源兜底，待主源发布后自动覆盖洗版，或开启多字幕组共存。</p>
+        <p><strong>默认已开启</strong>：主源更新慢时先用备用源兜底，待主源发布后自动覆盖洗版；同一集存在多条发布时，按发布时间<strong>优先保留最新版本</strong>（如 v2 修正版）。</p>
       </div>
 
       <div class="brs-mode-grid">

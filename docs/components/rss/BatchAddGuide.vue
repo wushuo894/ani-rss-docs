@@ -19,7 +19,7 @@
         <div class="ba-kv-list">
           <div class="ba-kv-row">
             <span class="ba-kv-k">源优先级</span>
-            <span class="ba-kv-v">同一作品的第 1 个字幕组作主 RSS，其余作备用 RSS（实际启用备用下载需开启 <a href="/config/basic/rss#back-rss">备用 RSS</a>）。</span>
+            <span class="ba-kv-v">同一作品的第 1 个字幕组作主 RSS，其余作备用 RSS（<a href="/config/basic/rss#back-rss">备用 RSS</a> 默认已启用）。</span>
           </div>
           <div class="ba-kv-row">
             <span class="ba-kv-k">匹配隔离</span>

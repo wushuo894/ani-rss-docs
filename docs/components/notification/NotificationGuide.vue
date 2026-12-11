@@ -270,12 +270,12 @@ Body:   \${notification}`,
 const actionTabs = [
   {
     key: 'emby',
-    label: 'Emby 媒体库刷新',
+    label: 'Emby / Jellyfin 刷新',
     typeName: 'Emby 媒体库刷新',
-    title: 'Emby 媒体库自动刷新',
-    summary: '通常搭配「下载完成」状态使用，下载入库后自动通知 Emby 扫描指定媒体库。',
+    title: 'Emby / Jellyfin 媒体库自动刷新',
+    summary: '通常搭配「下载完成」状态使用，下载入库后自动通知 Emby（<strong>已兼容 Jellyfin</strong>）扫描指定媒体库。',
     steps: [
-      '在 Emby 的「设置 → 高级 → API 密钥」中创建新密钥。',
+      '在 Emby 或 Jellyfin 的「控制台 → 高级 → API 密钥」中创建新密钥。',
       '填写 <code>EmbyHost</code>（例如 <code>http://192.168.1.10:8096</code>）与「Emby密钥」。',
       '点击「媒体库」旁的刷新按钮，拉取并勾选需要刷新的媒体库。',
       '按需设置「延迟」（单位：秒），用于等待文件移动或刮削完成后再触发扫描。',

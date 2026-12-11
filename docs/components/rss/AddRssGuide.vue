@@ -61,7 +61,7 @@
           </div>
           <div class="ar-kv-row">
             <span class="ar-kv-k">主 / 备用 RSS</span>
-            <span class="ar-kv-v">主订阅源与多路备用源，提升稳定性；使用备用源需先开启 <a href="/config/basic/rss#back-rss">备用 RSS</a>。</span>
+            <span class="ar-kv-v">主订阅源与多路备用源，提升稳定性（<a href="/config/basic/rss#back-rss">备用 RSS</a> 默认已启用，支持自动洗版）。</span>
           </div>
           <div class="ar-kv-row">
             <span class="ar-kv-k">季与集数偏移</span>

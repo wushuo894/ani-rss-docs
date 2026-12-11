@@ -3,7 +3,7 @@
     <div class="bt-card">
       <div class="bt-card-head">
         <h3>自动更新下载器 Trackers</h3>
-        <p>定期同步公网 Tracker 列表到下载器，加快冷门资源与跨网环境的 Peer 发现效率。</p>
+        <p>支持开启「<strong>每天 1:00 自动更新</strong>」定期同步公网 Tracker 列表到下载器，加快冷门资源与跨网环境的 Peer 发现效率。</p>
       </div>
 
       <div class="bt-chips">
