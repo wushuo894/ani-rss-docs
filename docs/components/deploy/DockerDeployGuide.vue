@@ -155,7 +155,7 @@
       <div class="dk-card-head">
         <div class="dk-head-copy">
           <h3>下载器接入参数速查</h3>
-          <p>按上述配置启动后，前往 <a href="/config/download">下载设置</a> 填入以下参数（qBittorrent 初始密码请在容器日志中查看）。</p>
+          <p>按上述配置启动后，前往 <a href="/config/download/">下载设置</a> 填入以下参数（qBittorrent 初始密码请在容器日志中查看）。</p>
         </div>
       </div>
 

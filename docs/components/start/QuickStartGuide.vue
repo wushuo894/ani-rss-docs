@@ -116,7 +116,7 @@
         </div>
 
         <div class="qs-note is-warn">
-          <strong>Docker 挂载必须一致：</strong>ANI-RSS 与下载器需使用<strong>相同的容器内路径</strong>挂载同一宿主机媒体目录（例如均将 <code>/volume2/Media</code> 挂载为 <code>/Media</code>），否则重命名、跳过与刮削会失效。测试通过后请点击右上角 <strong>保存</strong>（<a href="/config/download#save-path">更多路径变量</a>）。
+          <strong>Docker 挂载必须一致：</strong>ANI-RSS 与下载器需使用<strong>相同的容器内路径</strong>挂载同一宿主机媒体目录（例如均将 <code>/volume2/Media</code> 挂载为 <code>/Media</code>），否则重命名、跳过与刮削会失效。测试通过后请点击右上角 <strong>保存</strong>（<a href="/config/download/#save-path">更多路径变量</a>）。
         </div>
       </div>
 

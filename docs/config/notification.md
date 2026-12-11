@@ -29,7 +29,7 @@ import NotificationTemplatePlayground from '../components/notification/Notificat
 <NotificationStatusGrid />
 
 ::: warning 下载器限制
-Aria2 不支持「下载完成」事件，无法触发文件移动与 OpenList 上传（详见[下载工具](/config/download#下载工具)）。
+Aria2 不支持「下载完成」事件，无法触发文件移动与 OpenList 上传（详见[下载工具](/config/download/#下载工具)）。
 :::
 
 ## 消息渠道

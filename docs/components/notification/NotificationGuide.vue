@@ -312,7 +312,7 @@ const actionTabs = [
     title: '下载完成后自动移动 / 复制文件',
     summary: '将下载完成的番剧移至另一个本地目录，也可配合 CD2 等挂载目录写入网盘。通知状态必须勾选 <strong>「下载完成」</strong>。',
     fields: [
-      { name: '目标位置', desc: '番剧的目标目录，支持 <a href="/config/download#save-path">保存位置模板变量</a>' },
+      { name: '目标位置', desc: '番剧的目标目录，支持 <a href="/config/download/#save-path">保存位置模板变量</a>' },
       { name: '目标位置（剧场版）', desc: 'OVA / 剧场版的目标目录' },
       { name: '复制模式', desc: '开启时保留源文件（适合继续做种）；关闭时复制成功后删除源文件' },
       { name: '删除旧的同集文件', desc: '清理目标目录中的同集旧版本，用于高画质洗版' },
@@ -339,7 +339,7 @@ const actionTabs = [
     fields: [
       { name: 'Host', desc: 'OpenList 的 HTTP 服务地址，例如 <code>http://192.168.1.10:5244</code>' },
       { name: 'ApiKey', desc: '在 OpenList 管理页面的「设置 → 其他 → 令牌」中获取' },
-      { name: '上传位置', desc: 'OpenList 内的番剧目标路径，支持 <a href="/config/download#save-path">保存位置模板变量</a>' },
+      { name: '上传位置', desc: 'OpenList 内的番剧目标路径，支持 <a href="/config/download/#save-path">保存位置模板变量</a>' },
       { name: '上传位置（剧场版）', desc: 'OpenList 内的 OVA / 剧场版目标路径' },
       { name: '上传完成后删除本地文件', desc: '上传成功后删除本地副本；需要保留本地或继续做种时请关闭' },
       { name: '删除旧的同集文件', desc: '清理上传目标中的同集旧版本，用于洗版' },

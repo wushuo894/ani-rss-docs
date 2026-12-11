@@ -169,7 +169,7 @@ netsh int ipv6 set dynamic tcp start=55000 num=10536
 
 - 请确保 **ani-rss** 和 **qBittorrent** 的映射位置一致
 - 请关闭❌ [自动跳过](config/basic/rss#auto-skip)
-- 请开启✅ [自动删除](config/download#auto-delete)
+- 请开启✅ [自动删除](/config/download/#auto-delete)
 
 :::
 
@@ -193,7 +193,7 @@ netsh int ipv6 set dynamic tcp start=55000 num=10536
 ::: info 配置调整
 
 - 请关闭❌ [自动跳过](config/basic/rss#auto-skip)
-- 请开启✅ [自动删除](config/download#auto-delete)
+- 请开启✅ [自动删除](/config/download/#auto-delete)
 
 :::
 

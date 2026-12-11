@@ -39,7 +39,7 @@ export default defineConfig({
                     {text: '合集下载', link: '/collection'},
                     {text: '视频播放', link: '/play'},
                     {text: 'MCP 工具', link: '/mcp'},
-                    {text: '下载设置', link: '/config/download'},
+                    {text: '下载设置', link: '/config/download/'},
                     {text: '基本设置', link: '/config/basic/page'},
                     {text: '代理', link: '/config/proxy'},
                     {text: '安全', link: '/config/security'},
@@ -90,7 +90,7 @@ export default defineConfig({
                     {text: 'MCP 工具', link: '/mcp'},
                     {
                         text: '下载设置',
-                        link: '/config/download',
+                        link: '/config/download/',
                         items: [
                             {text: 'qBittorrent', link: '/config/download/qbittorrent'}
                         ]
