@@ -24,6 +24,16 @@
     --ani-border-strong: rgba(15, 23, 42, 0.16);
     --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
 
+    /* 文档指南卡片统一毛玻璃变量 */
+    --ani-doc-surface: rgba(255, 255, 255, 0.68);
+    --ani-doc-surface-sub: rgba(15, 23, 42, 0.032);
+    --ani-doc-border: rgba(15, 23, 42, 0.09);
+    --ani-doc-text: #1c1c1e;
+    --ani-doc-text-muted: #52525b;
+    --ani-doc-accent: #e05a2b;
+    --ani-doc-accent-soft: rgba(224, 90, 43, 0.1);
+    --ani-doc-accent-border: rgba(224, 90, 43, 0.32);
+
     /* 磨砂透明导航栏与侧边栏 */
     --vp-nav-bg-color: rgba(255, 255, 255, 0.3);
     --vp-nav-backdrop-filter: blur(12px) saturate(140%);
@@ -49,6 +59,16 @@ html.dark {
     --ani-border: rgba(255, 255, 255, 0.09);
     --ani-border-strong: rgba(255, 255, 255, 0.16);
     --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
+
+    /* 文档指南卡片暗色通透毛玻璃变量 */
+    --ani-doc-surface: rgba(255, 255, 255, 0.055);
+    --ani-doc-surface-sub: rgba(10, 12, 18, 0.36);
+    --ani-doc-border: rgba(255, 255, 255, 0.09);
+    --ani-doc-text: #f4f4f6;
+    --ani-doc-text-muted: #a8a8b3;
+    --ani-doc-accent: #ff7a45;
+    --ani-doc-accent-soft: rgba(255, 122, 69, 0.16);
+    --ani-doc-accent-border: rgba(255, 122, 69, 0.36);
 
     --vp-nav-bg-color: rgba(17, 19, 24, 0.26);
     --vp-nav-backdrop-filter: blur(12px) saturate(140%);

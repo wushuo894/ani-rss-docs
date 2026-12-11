@@ -151,14 +151,14 @@ async function copyText(text, key) {
 
 <style scoped>
 .bo-wrap {
-  --bo-surface: rgba(255, 255, 255, 0.68);
-  --bo-surface-sub: rgba(15, 23, 42, 0.032);
-  --bo-border: rgba(15, 23, 42, 0.09);
-  --bo-text: #1c1c1e;
-  --bo-text-muted: #52525b;
-  --bo-accent: #e05a2b;
-  --bo-accent-soft: rgba(224, 90, 43, 0.1);
-  --bo-accent-border: rgba(224, 90, 43, 0.32);
+  --bo-surface: var(--ani-doc-surface);
+  --bo-surface-sub: var(--ani-doc-surface-sub);
+  --bo-border: var(--ani-doc-border);
+  --bo-text: var(--ani-doc-text);
+  --bo-text-muted: var(--ani-doc-text-muted);
+  --bo-accent: var(--ani-doc-accent);
+  --bo-accent-soft: var(--ani-doc-accent-soft);
+  --bo-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -344,18 +344,5 @@ async function copyText(text, key) {
   .bo-jump-grid {
     grid-template-columns: 1fr;
   }
-}
-</style>
-
-<style>
-html.dark .bo-wrap {
-  --bo-surface: rgba(255, 255, 255, 0.055);
-  --bo-surface-sub: rgba(10, 12, 18, 0.36);
-  --bo-border: rgba(255, 255, 255, 0.09);
-  --bo-text: #f4f4f6;
-  --bo-text-muted: #a8a8b3;
-  --bo-accent: #ff7a45;
-  --bo-accent-soft: rgba(255, 122, 69, 0.16);
-  --bo-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

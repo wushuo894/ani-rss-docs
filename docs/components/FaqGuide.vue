@@ -359,14 +359,14 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .fq-wrap {
-  --fq-surface: rgba(255, 255, 255, 0.68);
-  --fq-surface-sub: rgba(15, 23, 42, 0.032);
-  --fq-border: rgba(15, 23, 42, 0.09);
-  --fq-text: #1c1c1e;
-  --fq-text-muted: #52525b;
-  --fq-accent: #e05a2b;
-  --fq-accent-soft: rgba(224, 90, 43, 0.1);
-  --fq-accent-border: rgba(224, 90, 43, 0.32);
+  --fq-surface: var(--ani-doc-surface);
+  --fq-surface-sub: var(--ani-doc-surface-sub);
+  --fq-border: var(--ani-doc-border);
+  --fq-text: var(--ani-doc-text);
+  --fq-text-muted: var(--ani-doc-text-muted);
+  --fq-accent: var(--ani-doc-accent);
+  --fq-accent-soft: var(--ani-doc-accent-soft);
+  --fq-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -664,18 +664,5 @@ onBeforeUnmount(() => {
   border: 1px solid var(--fq-border);
   text-align: center;
   color: var(--fq-text-muted);
-}
-</style>
-
-<style>
-html.dark .fq-wrap {
-  --fq-surface: rgba(255, 255, 255, 0.055);
-  --fq-surface-sub: rgba(10, 12, 18, 0.36);
-  --fq-border: rgba(255, 255, 255, 0.09);
-  --fq-text: #f4f4f6;
-  --fq-text-muted: #a8a8b3;
-  --fq-accent: #ff7a45;
-  --fq-accent-soft: rgba(255, 122, 69, 0.16);
-  --fq-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

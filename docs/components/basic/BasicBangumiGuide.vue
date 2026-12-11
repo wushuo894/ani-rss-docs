@@ -92,14 +92,14 @@ async function copyText(text, key) {
 
 <style scoped>
 .bbg-wrap {
-  --bbg-surface: rgba(255, 255, 255, 0.68);
-  --bbg-surface-sub: rgba(15, 23, 42, 0.032);
-  --bbg-border: rgba(15, 23, 42, 0.09);
-  --bbg-text: #1c1c1e;
-  --bbg-text-muted: #52525b;
-  --bbg-accent: #e05a2b;
-  --bbg-accent-soft: rgba(224, 90, 43, 0.1);
-  --bbg-accent-border: rgba(224, 90, 43, 0.32);
+  --bbg-surface: var(--ani-doc-surface);
+  --bbg-surface-sub: var(--ani-doc-surface-sub);
+  --bbg-border: var(--ani-doc-border);
+  --bbg-text: var(--ani-doc-text);
+  --bbg-text-muted: var(--ani-doc-text-muted);
+  --bbg-accent: var(--ani-doc-accent);
+  --bbg-accent-soft: var(--ani-doc-accent-soft);
+  --bbg-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -237,18 +237,5 @@ async function copyText(text, key) {
 .bbg-tip strong,
 .bbg-warn strong {
   color: var(--bbg-text);
-}
-</style>
-
-<style>
-html.dark .bbg-wrap {
-  --bbg-surface: rgba(255, 255, 255, 0.055);
-  --bbg-surface-sub: rgba(10, 12, 18, 0.36);
-  --bbg-border: rgba(255, 255, 255, 0.09);
-  --bbg-text: #f4f4f6;
-  --bbg-text-muted: #a8a8b3;
-  --bbg-accent: #ff7a45;
-  --bbg-accent-soft: rgba(255, 122, 69, 0.16);
-  --bbg-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

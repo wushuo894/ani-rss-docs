@@ -158,14 +158,14 @@ async function copyText(text, key) {
 
 <style scoped>
 .br-wrap {
-  --br-surface: rgba(255, 255, 255, 0.68);
-  --br-surface-sub: rgba(15, 23, 42, 0.032);
-  --br-border: rgba(15, 23, 42, 0.09);
-  --br-text: #1c1c1e;
-  --br-text-muted: #52525b;
-  --br-accent: #e05a2b;
-  --br-accent-soft: rgba(224, 90, 43, 0.1);
-  --br-accent-border: rgba(224, 90, 43, 0.32);
+  --br-surface: var(--ani-doc-surface);
+  --br-surface-sub: var(--ani-doc-surface-sub);
+  --br-border: var(--ani-doc-border);
+  --br-text: var(--ani-doc-text);
+  --br-text-muted: var(--ani-doc-text-muted);
+  --br-accent: var(--ani-doc-accent);
+  --br-accent-soft: var(--ani-doc-accent-soft);
+  --br-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -420,17 +420,6 @@ async function copyText(text, key) {
 </style>
 
 <style>
-html.dark .br-wrap {
-  --br-surface: rgba(255, 255, 255, 0.055);
-  --br-surface-sub: rgba(10, 12, 18, 0.36);
-  --br-border: rgba(255, 255, 255, 0.09);
-  --br-text: #f4f4f6;
-  --br-text-muted: #a8a8b3;
-  --br-accent: #ff7a45;
-  --br-accent-soft: rgba(255, 122, 69, 0.16);
-  --br-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .br-danger {
   color: #f87171;
 }

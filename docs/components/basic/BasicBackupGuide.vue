@@ -54,14 +54,14 @@
 
 <style scoped>
 .bbk-wrap {
-  --bbk-surface: rgba(255, 255, 255, 0.68);
-  --bbk-surface-sub: rgba(15, 23, 42, 0.032);
-  --bbk-border: rgba(15, 23, 42, 0.09);
-  --bbk-text: #1c1c1e;
-  --bbk-text-muted: #52525b;
-  --bbk-accent: #e05a2b;
-  --bbk-accent-soft: rgba(224, 90, 43, 0.1);
-  --bbk-accent-border: rgba(224, 90, 43, 0.32);
+  --bbk-surface: var(--ani-doc-surface);
+  --bbk-surface-sub: var(--ani-doc-surface-sub);
+  --bbk-border: var(--ani-doc-border);
+  --bbk-text: var(--ani-doc-text);
+  --bbk-text-muted: var(--ani-doc-text-muted);
+  --bbk-accent: var(--ani-doc-accent);
+  --bbk-accent-soft: var(--ani-doc-accent-soft);
+  --bbk-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -191,18 +191,5 @@
   .bbk-grid {
     grid-template-columns: 1fr;
   }
-}
-</style>
-
-<style>
-html.dark .bbk-wrap {
-  --bbk-surface: rgba(255, 255, 255, 0.055);
-  --bbk-surface-sub: rgba(10, 12, 18, 0.36);
-  --bbk-border: rgba(255, 255, 255, 0.09);
-  --bbk-text: #f4f4f6;
-  --bbk-text-muted: #a8a8b3;
-  --bbk-accent: #ff7a45;
-  --bbk-accent-soft: rgba(255, 122, 69, 0.16);
-  --bbk-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

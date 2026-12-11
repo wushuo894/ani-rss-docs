@@ -130,14 +130,14 @@ async function copyMigration() {
 
 <style scoped>
 .brs-wrap {
-  --brs-surface: rgba(255, 255, 255, 0.68);
-  --brs-surface-sub: rgba(15, 23, 42, 0.032);
-  --brs-border: rgba(15, 23, 42, 0.09);
-  --brs-text: #1c1c1e;
-  --brs-text-muted: #52525b;
-  --brs-accent: #e05a2b;
-  --brs-accent-soft: rgba(224, 90, 43, 0.1);
-  --brs-accent-border: rgba(224, 90, 43, 0.32);
+  --brs-surface: var(--ani-doc-surface);
+  --brs-surface-sub: var(--ani-doc-surface-sub);
+  --brs-border: var(--ani-doc-border);
+  --brs-text: var(--ani-doc-text);
+  --brs-text-muted: var(--ani-doc-text-muted);
+  --brs-accent: var(--ani-doc-accent);
+  --brs-accent-soft: var(--ani-doc-accent-soft);
+  --brs-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -320,17 +320,6 @@ async function copyMigration() {
 </style>
 
 <style>
-html.dark .brs-wrap {
-  --brs-surface: rgba(255, 255, 255, 0.055);
-  --brs-surface-sub: rgba(10, 12, 18, 0.36);
-  --brs-border: rgba(255, 255, 255, 0.09);
-  --brs-text: #f4f4f6;
-  --brs-text-muted: #a8a8b3;
-  --brs-accent: #ff7a45;
-  --brs-accent-soft: rgba(255, 122, 69, 0.16);
-  --brs-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .brs-badge.is-sub {
   background: rgba(96, 165, 250, 0.16);
   color: #93c5fd;

@@ -62,14 +62,14 @@ const targets = [
 
 <style scoped>
 .px-wrap {
-  --px-surface: rgba(255, 255, 255, 0.68);
-  --px-surface-sub: rgba(15, 23, 42, 0.032);
-  --px-border: rgba(15, 23, 42, 0.09);
-  --px-text: #1c1c1e;
-  --px-text-muted: #52525b;
-  --px-accent: #e05a2b;
-  --px-accent-soft: rgba(224, 90, 43, 0.1);
-  --px-accent-border: rgba(224, 90, 43, 0.32);
+  --px-surface: var(--ani-doc-surface);
+  --px-surface-sub: var(--ani-doc-surface-sub);
+  --px-border: var(--ani-doc-border);
+  --px-text: var(--ani-doc-text);
+  --px-text-muted: var(--ani-doc-text-muted);
+  --px-accent: var(--ani-doc-accent);
+  --px-accent-soft: var(--ani-doc-accent-soft);
+  --px-accent-border: var(--ani-doc-accent-border);
 
   margin: 16px 0 24px;
   color: var(--px-text);
@@ -221,17 +221,6 @@ const targets = [
 </style>
 
 <style>
-html.dark .px-wrap {
-  --px-surface: rgba(255, 255, 255, 0.055);
-  --px-surface-sub: rgba(10, 12, 18, 0.36);
-  --px-border: rgba(255, 255, 255, 0.09);
-  --px-text: #f4f4f6;
-  --px-text-muted: #a8a8b3;
-  --px-accent: #ff7a45;
-  --px-accent-soft: rgba(255, 122, 69, 0.16);
-  --px-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .px-warn-pill {
   color: #fbbf24;
 }

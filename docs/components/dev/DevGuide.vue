@@ -227,14 +227,14 @@ async function copyText(text, key) {
 
 <style scoped>
 .dg-wrap {
-  --dg-surface: rgba(255, 255, 255, 0.68);
-  --dg-surface-sub: rgba(15, 23, 42, 0.032);
-  --dg-border: rgba(15, 23, 42, 0.09);
-  --dg-text: #1c1c1e;
-  --dg-text-muted: #52525b;
-  --dg-accent: #e05a2b;
-  --dg-accent-soft: rgba(224, 90, 43, 0.1);
-  --dg-accent-border: rgba(224, 90, 43, 0.32);
+  --dg-surface: var(--ani-doc-surface);
+  --dg-surface-sub: var(--ani-doc-surface-sub);
+  --dg-border: var(--ani-doc-border);
+  --dg-text: var(--ani-doc-text);
+  --dg-text-muted: var(--ani-doc-text-muted);
+  --dg-accent: var(--ani-doc-accent);
+  --dg-accent-soft: var(--ani-doc-accent-soft);
+  --dg-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -543,18 +543,5 @@ async function copyText(text, key) {
   .dg-out-grid {
     grid-template-columns: 1fr;
   }
-}
-</style>
-
-<style>
-html.dark .dg-wrap {
-  --dg-surface: rgba(255, 255, 255, 0.055);
-  --dg-surface-sub: rgba(10, 12, 18, 0.36);
-  --dg-border: rgba(255, 255, 255, 0.09);
-  --dg-text: #f4f4f6;
-  --dg-text-muted: #a8a8b3;
-  --dg-accent: #ff7a45;
-  --dg-accent-soft: rgba(255, 122, 69, 0.16);
-  --dg-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

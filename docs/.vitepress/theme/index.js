@@ -7,10 +7,10 @@ import Contributors from '../../components/Contributors.vue';
 import History from '../../components/History.vue';
 import HomePage from '../../components/HomePage.vue';
 
-// 引入 Vuetify
+// 按需引入实际用到的 Vuetify 组件，大幅缩减首屏 JS 体积
 import {createVuetify} from 'vuetify';
-import * as components from 'vuetify/components';
-import * as directives from 'vuetify/directives';
+import {VAvatar, VBtn, VIcon, VSnackbar, VTextField, VTooltip} from 'vuetify/components';
+import {Ripple} from 'vuetify/directives';
 import 'vuetify/styles';
 import '@mdi/font/css/materialdesignicons.css';
 
@@ -22,8 +22,17 @@ import './custom.css';
 
 const vuetify = createVuetify({
     ssr: true,
-    components,
-    directives,
+    components: {
+        VAvatar,
+        VBtn,
+        VIcon,
+        VSnackbar,
+        VTextField,
+        VTooltip,
+    },
+    directives: {
+        Ripple,
+    },
     theme: {
         defaultTheme: 'aniLight',
         themes: {

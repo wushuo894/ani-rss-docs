@@ -170,14 +170,14 @@ const calcResult = computed(() => {
 
 <style scoped>
 .ba-wrap {
-  --ba-surface: rgba(255, 255, 255, 0.68);
-  --ba-surface-sub: rgba(15, 23, 42, 0.032);
-  --ba-border: rgba(15, 23, 42, 0.09);
-  --ba-text: #1c1c1e;
-  --ba-text-muted: #52525b;
-  --ba-accent: #e05a2b;
-  --ba-accent-soft: rgba(224, 90, 43, 0.1);
-  --ba-accent-border: rgba(224, 90, 43, 0.32);
+  --ba-surface: var(--ani-doc-surface);
+  --ba-surface-sub: var(--ani-doc-surface-sub);
+  --ba-border: var(--ani-doc-border);
+  --ba-text: var(--ani-doc-text);
+  --ba-text-muted: var(--ani-doc-text-muted);
+  --ba-accent: var(--ani-doc-accent);
+  --ba-accent-soft: var(--ani-doc-accent-soft);
+  --ba-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -414,18 +414,5 @@ const calcResult = computed(() => {
   .ba-calc-inputs {
     grid-template-columns: 1fr;
   }
-}
-</style>
-
-<style>
-html.dark .ba-wrap {
-  --ba-surface: rgba(255, 255, 255, 0.055);
-  --ba-surface-sub: rgba(10, 12, 18, 0.36);
-  --ba-border: rgba(255, 255, 255, 0.09);
-  --ba-text: #f4f4f6;
-  --ba-text-muted: #a8a8b3;
-  --ba-accent: #ff7a45;
-  --ba-accent-soft: rgba(255, 122, 69, 0.16);
-  --ba-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

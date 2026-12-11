@@ -119,14 +119,14 @@
 
 <style scoped>
 .bp-wrap {
-  --bp-surface: rgba(255, 255, 255, 0.68);
-  --bp-surface-sub: rgba(15, 23, 42, 0.032);
-  --bp-border: rgba(15, 23, 42, 0.09);
-  --bp-text: #1c1c1e;
-  --bp-text-muted: #52525b;
-  --bp-accent: #e05a2b;
-  --bp-accent-soft: rgba(224, 90, 43, 0.1);
-  --bp-accent-border: rgba(224, 90, 43, 0.32);
+  --bp-surface: var(--ani-doc-surface);
+  --bp-surface-sub: var(--ani-doc-surface-sub);
+  --bp-border: var(--ani-doc-border);
+  --bp-text: var(--ani-doc-text);
+  --bp-text-muted: var(--ani-doc-text-muted);
+  --bp-accent: var(--ani-doc-accent);
+  --bp-accent-soft: var(--ani-doc-accent-soft);
+  --bp-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -322,17 +322,6 @@
 </style>
 
 <style>
-html.dark .bp-wrap {
-  --bp-surface: rgba(255, 255, 255, 0.055);
-  --bp-surface-sub: rgba(10, 12, 18, 0.36);
-  --bp-border: rgba(255, 255, 255, 0.09);
-  --bp-text: #f4f4f6;
-  --bp-text-muted: #a8a8b3;
-  --bp-accent: #ff7a45;
-  --bp-accent-soft: rgba(255, 122, 69, 0.16);
-  --bp-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .bp-scope.is-local {
   background: rgba(96, 165, 250, 0.16);
   color: #93c5fd;

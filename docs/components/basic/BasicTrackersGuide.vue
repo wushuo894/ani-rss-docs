@@ -51,14 +51,14 @@ async function copyUrl() {
 
 <style scoped>
 .bt-wrap {
-  --bt-surface: rgba(255, 255, 255, 0.68);
-  --bt-surface-sub: rgba(15, 23, 42, 0.032);
-  --bt-border: rgba(15, 23, 42, 0.09);
-  --bt-text: #1c1c1e;
-  --bt-text-muted: #52525b;
-  --bt-accent: #e05a2b;
-  --bt-accent-soft: rgba(224, 90, 43, 0.1);
-  --bt-accent-border: rgba(224, 90, 43, 0.32);
+  --bt-surface: var(--ani-doc-surface);
+  --bt-surface-sub: var(--ani-doc-surface-sub);
+  --bt-border: var(--ani-doc-border);
+  --bt-text: var(--ani-doc-text);
+  --bt-text-muted: var(--ani-doc-text-muted);
+  --bt-accent: var(--ani-doc-accent);
+  --bt-accent-soft: var(--ani-doc-accent-soft);
+  --bt-accent-border: var(--ani-doc-accent-border);
 
   margin: 16px 0 24px;
   color: var(--bt-text);
@@ -158,18 +158,5 @@ async function copyUrl() {
 
 .bt-warn strong {
   color: var(--bt-text);
-}
-</style>
-
-<style>
-html.dark .bt-wrap {
-  --bt-surface: rgba(255, 255, 255, 0.055);
-  --bt-surface-sub: rgba(10, 12, 18, 0.36);
-  --bt-border: rgba(255, 255, 255, 0.09);
-  --bt-text: #f4f4f6;
-  --bt-text-muted: #a8a8b3;
-  --bt-accent: #ff7a45;
-  --bt-accent-soft: rgba(255, 122, 69, 0.16);
-  --bt-accent-border: rgba(255, 122, 69, 0.36);
 }
 </style>

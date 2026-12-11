@@ -116,14 +116,14 @@ async function copyWhitelist() {
 
 <style scoped>
 .sec-wrap {
-  --sec-surface: rgba(255, 255, 255, 0.68);
-  --sec-surface-sub: rgba(15, 23, 42, 0.032);
-  --sec-border: rgba(15, 23, 42, 0.09);
-  --sec-text: #1c1c1e;
-  --sec-text-muted: #52525b;
-  --sec-accent: #e05a2b;
-  --sec-accent-soft: rgba(224, 90, 43, 0.1);
-  --sec-accent-border: rgba(224, 90, 43, 0.32);
+  --sec-surface: var(--ani-doc-surface);
+  --sec-surface-sub: var(--ani-doc-surface-sub);
+  --sec-border: var(--ani-doc-border);
+  --sec-text: var(--ani-doc-text);
+  --sec-text-muted: var(--ani-doc-text-muted);
+  --sec-accent: var(--ani-doc-accent);
+  --sec-accent-soft: var(--ani-doc-accent-soft);
+  --sec-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -316,17 +316,6 @@ async function copyWhitelist() {
 </style>
 
 <style>
-html.dark .sec-wrap {
-  --sec-surface: rgba(255, 255, 255, 0.055);
-  --sec-surface-sub: rgba(10, 12, 18, 0.36);
-  --sec-border: rgba(255, 255, 255, 0.09);
-  --sec-text: #f4f4f6;
-  --sec-text-muted: #a8a8b3;
-  --sec-accent: #ff7a45;
-  --sec-accent-soft: rgba(255, 122, 69, 0.16);
-  --sec-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .sec-tag {
   background: rgba(96, 165, 250, 0.16);
   color: #93c5fd;

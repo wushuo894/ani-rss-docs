@@ -174,14 +174,14 @@ const articles = [
 
 <style scoped>
 .op-wrap {
-  --op-surface: rgba(255, 255, 255, 0.68);
-  --op-surface-sub: rgba(15, 23, 42, 0.032);
-  --op-border: rgba(15, 23, 42, 0.09);
-  --op-text: #1c1c1e;
-  --op-text-muted: #52525b;
-  --op-accent: #e05a2b;
-  --op-accent-soft: rgba(224, 90, 43, 0.1);
-  --op-accent-border: rgba(224, 90, 43, 0.32);
+  --op-surface: var(--ani-doc-surface);
+  --op-surface-sub: var(--ani-doc-surface-sub);
+  --op-border: var(--ani-doc-border);
+  --op-text: var(--ani-doc-text);
+  --op-text-muted: var(--ani-doc-text-muted);
+  --op-accent: var(--ani-doc-accent);
+  --op-accent-soft: var(--ani-doc-accent-soft);
+  --op-accent-border: var(--ani-doc-accent-border);
 
   display: flex;
   flex-direction: column;
@@ -512,17 +512,6 @@ const articles = [
 </style>
 
 <style>
-html.dark .op-wrap {
-  --op-surface: rgba(255, 255, 255, 0.055);
-  --op-surface-sub: rgba(10, 12, 18, 0.36);
-  --op-border: rgba(255, 255, 255, 0.09);
-  --op-text: #f4f4f6;
-  --op-text-muted: #a8a8b3;
-  --op-accent: #ff7a45;
-  --op-accent-soft: rgba(255, 122, 69, 0.16);
-  --op-accent-border: rgba(255, 122, 69, 0.36);
-}
-
 html.dark .op-notice-badge {
   color: #fbbf24;
 }
