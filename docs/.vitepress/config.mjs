@@ -301,6 +301,24 @@ export default defineConfig({
             }
         },
         plugins: [
+            {
+                name: 'ani-css-layer-order',
+                enforce: 'post',
+                // 编译打包时将 @layer 顺序前置到主样式第 0 字节，避免 @layer __vitepress_base 排在 vuetify-* 之后覆盖组件样式
+                generateBundle(_, bundle) {
+                    const layerHeader = '@layer __vitepress_base,vuetify-core,vuetify-components,vuetify-overrides,vuetify-utilities,vuetify-final;';
+                    for (const asset of Object.values(bundle)) {
+                        if (
+                            asset.type === 'asset' &&
+                            asset.fileName.endsWith('.css') &&
+                            typeof asset.source === 'string' &&
+                            asset.source.includes('@layer __vitepress_base')
+                        ) {
+                            asset.source = layerHeader + asset.source;
+                        }
+                    }
+                }
+            },
             compression({
                 // 关闭冗余压缩日志
                 verbose: false,

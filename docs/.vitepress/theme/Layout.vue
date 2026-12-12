@@ -151,6 +151,7 @@ onBeforeUnmount(() => {
 .ani-backtop {
   position: fixed !important;
   z-index: 20;
+  border-radius: 50% !important;
   border: 1px solid var(--ani-border-strong) !important;
   background: var(--ani-surface) !important;
   color: var(--vp-c-text-1) !important;

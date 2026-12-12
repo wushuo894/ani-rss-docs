@@ -167,6 +167,11 @@ html {
     }
 }
 
+/* 右侧目录栏底部默认使用实底 --vp-c-bg 渐隐遮罩，在透明极光背景上会形成割裂阴影条 */
+.VPDoc .aside-curtain {
+    display: none !important;
+}
+
 :root {
     --ani-curtain-bg: rgba(247, 248, 250, 0.38);
 }

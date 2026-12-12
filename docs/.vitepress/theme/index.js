@@ -7,12 +7,12 @@ import Contributors from '../../components/Contributors.vue';
 import History from '../../components/History.vue';
 import HomePage from '../../components/HomePage.vue';
 
-// 按需引入实际用到的 Vuetify 组件，大幅缩减首屏 JS 体积
+// 按需引入实际用到的 Vuetify 组件，大幅缩减首屏 JS 体积；先引入样式层声明再引入组件
+import 'vuetify/styles';
+import '@mdi/font/css/materialdesignicons.css';
 import {createVuetify} from 'vuetify';
 import {VAvatar, VBtn, VIcon, VSnackbar, VTextField, VTooltip} from 'vuetify/components';
 import {Ripple} from 'vuetify/directives';
-import 'vuetify/styles';
-import '@mdi/font/css/materialdesignicons.css';
 
 import {NProgress} from 'nprogress-v2';
 import 'nprogress-v2/dist/index.css';
