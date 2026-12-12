@@ -339,12 +339,18 @@ const copyText = async (text, key) => {
 }
 
 .qs-panel {
-  padding: 1.3rem 1.4rem;
-  border-radius: 14px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   border: 1px solid var(--ani-border);
   background: var(--ani-surface);
   backdrop-filter: blur(16px) saturate(150%);
   -webkit-backdrop-filter: blur(16px) saturate(150%);
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.qs-step-body {
   display: flex;
   flex-direction: column;
   gap: 1rem;
@@ -395,7 +401,7 @@ const copyText = async (text, key) => {
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
-  padding: 1rem;
+  padding: 1rem 1.05rem;
   border-radius: 12px;
   border: 1px solid var(--ani-border);
   background: var(--ani-surface-subtle);
@@ -456,9 +462,9 @@ const copyText = async (text, key) => {
 .qs-info-bar {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.85rem 1rem;
-  border-radius: 11px;
+  gap: 0.55rem;
+  padding: 0.9rem 1.05rem;
+  border-radius: 12px;
   border: 1px solid var(--ani-border);
   background: var(--ani-surface-subtle);
 }
@@ -747,8 +753,8 @@ const copyText = async (text, key) => {
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding-top: 0.9rem;
-  margin-top: 0.2rem;
+  padding-top: 1rem;
+  margin-top: 0.1rem;
   border-top: 1px solid var(--ani-border);
 }
 
@@ -813,8 +819,8 @@ const copyText = async (text, key) => {
 <style>
 html.dark .qs-stepper,
 html.dark .qs-panel {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .qs-deploy-card,
@@ -825,8 +831,8 @@ html.dark .qs-mode-card,
 html.dark .qs-check-item,
 html.dark .qs-next-card,
 html.dark .qs-nav-btn:not(.is-primary) {
-  background: rgba(10, 12, 18, 0.42);
-  border-color: rgba(255, 255, 255, 0.09);
+  background: var(--ani-doc-surface-sub);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .qs-note.is-warn {

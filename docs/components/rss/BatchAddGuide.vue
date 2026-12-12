@@ -81,8 +81,8 @@ const steps = [
 
 .ba-step-card,
 .ba-card {
-  padding: 1rem 1.1rem;
-  border-radius: 13px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   border: 1px solid var(--ani-border);
   background: var(--ani-surface);
   backdrop-filter: blur(12px) saturate(140%);

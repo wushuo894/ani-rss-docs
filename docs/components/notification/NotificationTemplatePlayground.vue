@@ -680,8 +680,8 @@ html.dark .tpl-playground,
 html.dark .tpl-var-card,
 html.dark .tpl-cat-btn,
 html.dark .tpl-search {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .tpl-presets,
@@ -690,7 +690,7 @@ html.dark .tpl-event-select select,
 html.dark .tpl-copy-btn,
 html.dark .tpl-insert-btn,
 html.dark .tpl-var-scope {
-  background: rgba(10, 12, 18, 0.42);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface-sub);
+  border-color: var(--ani-doc-border);
 }
 </style>

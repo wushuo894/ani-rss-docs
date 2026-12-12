@@ -18,13 +18,7 @@
     --vp-c-divider: rgba(15, 23, 42, 0.085);
     --vp-c-gutter: rgba(15, 23, 42, 0.085);
 
-    --ani-surface: rgba(255, 255, 255, 0.76);
-    --ani-surface-subtle: rgba(247, 248, 250, 0.7);
-    --ani-border: rgba(15, 23, 42, 0.085);
-    --ani-border-strong: rgba(15, 23, 42, 0.16);
-    --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
-
-    /* 文档指南卡片统一毛玻璃变量 */
+    /* 文档指南卡片统一毛玻璃与间距变量 */
     --ani-doc-surface: rgba(255, 255, 255, 0.68);
     --ani-doc-surface-sub: rgba(15, 23, 42, 0.032);
     --ani-doc-border: rgba(15, 23, 42, 0.09);
@@ -33,11 +27,26 @@
     --ani-doc-accent: #e05a2b;
     --ani-doc-accent-soft: rgba(224, 90, 43, 0.1);
     --ani-doc-accent-border: rgba(224, 90, 43, 0.32);
+    --ani-doc-card-padding: 20px 22px;
+    --ani-doc-card-radius: 14px;
+
+    --ani-surface: var(--ani-doc-surface);
+    --ani-surface-subtle: var(--ani-doc-surface-sub);
+    --ani-surface-muted: var(--ani-doc-surface-sub);
+    --ani-border: var(--ani-doc-border);
+    --ani-border-strong: rgba(15, 23, 42, 0.16);
+    --ani-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
 
     /* 磨砂透明导航栏与侧边栏 */
     --vp-nav-bg-color: rgba(255, 255, 255, 0.3);
     --vp-nav-backdrop-filter: blur(12px) saturate(140%);
     --vp-sidebar-bg-color: rgba(247, 248, 250, 0.52);
+}
+
+@media (max-width: 640px) {
+    :root {
+        --ani-doc-card-padding: 16px;
+    }
 }
 
 html.dark {
@@ -54,12 +63,6 @@ html.dark {
     --vp-c-divider: rgba(255, 255, 255, 0.085);
     --vp-c-gutter: rgba(255, 255, 255, 0.085);
 
-    --ani-surface: rgba(23, 26, 33, 0.74);
-    --ani-surface-subtle: rgba(30, 34, 43, 0.68);
-    --ani-border: rgba(255, 255, 255, 0.09);
-    --ani-border-strong: rgba(255, 255, 255, 0.16);
-    --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
-
     /* 文档指南卡片暗色通透毛玻璃变量 */
     --ani-doc-surface: rgba(255, 255, 255, 0.055);
     --ani-doc-surface-sub: rgba(10, 12, 18, 0.36);
@@ -69,6 +72,13 @@ html.dark {
     --ani-doc-accent: #ff7a45;
     --ani-doc-accent-soft: rgba(255, 122, 69, 0.16);
     --ani-doc-accent-border: rgba(255, 122, 69, 0.36);
+
+    --ani-surface: var(--ani-doc-surface);
+    --ani-surface-subtle: var(--ani-doc-surface-sub);
+    --ani-surface-muted: var(--ani-doc-surface-sub);
+    --ani-border: var(--ani-doc-border);
+    --ani-border-strong: rgba(255, 255, 255, 0.16);
+    --ani-shadow: 0 12px 32px rgba(0, 0, 0, 0.32);
 
     --vp-nav-bg-color: rgba(17, 19, 24, 0.26);
     --vp-nav-backdrop-filter: blur(12px) saturate(140%);

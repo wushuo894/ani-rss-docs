@@ -138,8 +138,8 @@
 }
 
 .bp-card {
-  padding: 20px 22px;
-  border-radius: 16px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   background: var(--bp-surface);
   border: 1px solid var(--bp-border);
   backdrop-filter: blur(14px) saturate(145%);

@@ -16,6 +16,7 @@
     "markdown-it": "^14.3.3",
     "markdown-it-github-alerts": "^1.0.1",
     "vite-plugin-compression": "^0.5.1",
-    "vuetify": "^4.4.0"
+    "vuetify": "^4.4.0",
+    "md5": "^2.3.0"
   }
 }

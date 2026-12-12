@@ -500,8 +500,8 @@ onBeforeUnmount(() => {
 }
 
 .ng-panel {
-  padding: 1.25rem 1.35rem;
-  border-radius: 14px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   border: 1px solid var(--ani-border);
   background: var(--ani-surface);
   backdrop-filter: blur(16px) saturate(150%);
@@ -830,16 +830,16 @@ onBeforeUnmount(() => {
 <style>
 html.dark .ng-tabs,
 html.dark .ng-panel {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .ng-kv-list,
 html.dark .ng-example,
 html.dark .ng-note:not(.is-tip):not(.is-warn),
 html.dark .ng-doc-link {
-  background: rgba(10, 12, 18, 0.42);
-  border-color: rgba(255, 255, 255, 0.09);
+  background: var(--ani-doc-surface-sub);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .ng-kv-head {

@@ -329,14 +329,14 @@ const downloadJson = () => {
 
 <style>
 html.dark .wmb-card {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .wmb-head,
 html.dark .wmb-field input,
 html.dark .wmb-tree {
-  background: rgba(10, 12, 18, 0.42);
-  border-color: rgba(255, 255, 255, 0.09);
+  background: var(--ani-doc-surface-sub);
+  border-color: var(--ani-doc-border);
 }
 </style>

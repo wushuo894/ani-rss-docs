@@ -149,8 +149,8 @@ async function copyMigration() {
 }
 
 .brs-card {
-  padding: 20px 22px;
-  border-radius: 16px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   background: var(--brs-surface);
   border: 1px solid var(--brs-border);
   backdrop-filter: blur(14px) saturate(145%);

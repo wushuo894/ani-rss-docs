@@ -78,8 +78,8 @@ const targets = [
 }
 
 .px-card {
-  padding: 20px 22px;
-  border-radius: 14px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   background: var(--px-surface);
   border: 1px solid var(--px-border);
   backdrop-filter: blur(14px) saturate(145%);

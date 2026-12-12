@@ -734,13 +734,13 @@ html.dark .history-page .release-card,
 html.dark .history-page .more-footer,
 html.dark .history-page .state-card,
 html.dark .history-page .skeleton-card {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .history-page .release-assets {
-  background: rgba(10, 12, 18, 0.42);
-  border-color: rgba(255, 255, 255, 0.09);
+  background: var(--ani-doc-surface-sub);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .history-page .assets-summary:hover,

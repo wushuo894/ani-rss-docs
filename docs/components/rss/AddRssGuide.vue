@@ -238,8 +238,8 @@ const copyText = async (text, key) => {
 }
 
 .ar-card {
-  padding: 1.15rem 1.25rem;
-  border-radius: 14px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   border: 1px solid var(--ani-border);
   background: var(--ani-surface);
   backdrop-filter: blur(14px) saturate(145%);
@@ -298,6 +298,12 @@ const copyText = async (text, key) => {
 .ar-tab.is-active {
   background: var(--vp-c-brand-soft);
   color: var(--vp-c-brand-1);
+}
+
+.ar-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
 }
 
 .ar-kv-list {

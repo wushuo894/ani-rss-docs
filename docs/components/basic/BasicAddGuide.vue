@@ -189,8 +189,8 @@ const calcResult = computed(() => {
 }
 
 .ba-card {
-  padding: 20px 22px;
-  border-radius: 16px;
+  padding: var(--ani-doc-card-padding, 20px 22px);
+  border-radius: var(--ani-doc-card-radius, 14px);
   background: var(--ba-surface);
   border: 1px solid var(--ba-border);
   backdrop-filter: blur(14px) saturate(145%);

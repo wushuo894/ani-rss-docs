@@ -165,8 +165,8 @@ const statuses = [
 
 <style>
 html.dark .notif-status-card {
-  background: rgba(255, 255, 255, 0.045);
-  border-color: rgba(255, 255, 255, 0.1);
+  background: var(--ani-doc-surface);
+  border-color: var(--ani-doc-border);
 }
 
 html.dark .notif-badge.is-default {
