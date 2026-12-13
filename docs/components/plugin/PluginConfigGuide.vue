@@ -227,6 +227,13 @@ const officialPlugins = [
     type: 'notification',
     typeLabel: '通知',
     desc: 'Plex 媒体库刷新插件，支持指定媒体库名称/ID、延迟刷新与强制刷新元数据。'
+  },
+  {
+    id: 'ani-rss-plugin-desktop',
+    name: '桌面端系统通知',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: '通过 ani-rss-desktop 弹出系统原生通知，零配置自动连接桌面端，支持番剧封面与静音模式。'
   }
 ]
 
