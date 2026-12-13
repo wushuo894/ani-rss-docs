@@ -159,11 +159,67 @@ const officialPlugins = [
     desc: 'Gopeed（够快下载器）下载器插件，支持 Basic Auth 与 X-Api-Token 鉴权。'
   },
   {
+    id: 'ani-rss-plugin-deluge',
+    name: 'Deluge',
+    type: 'download',
+    typeLabel: '下载器',
+    desc: 'Deluge Web UI JSON-RPC 下载器插件，支持种子/磁力下载、删除、重命名与修改路径。'
+  },
+  {
     id: 'ani-rss-plugin-feishu',
     name: '飞书机器人',
     type: 'notification',
     typeLabel: '通知',
     desc: '飞书自定义群机器人通知插件，支持普通文本消息与 HmacSHA256 签名校验。'
+  },
+  {
+    id: 'ani-rss-plugin-wecom',
+    name: '企业微信机器人',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: '企业微信群机器人通知插件，支持纯文本与 Markdown 消息格式。'
+  },
+  {
+    id: 'ani-rss-plugin-dingtalk',
+    name: '钉钉机器人',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: '钉钉自定义群机器人通知插件，支持纯文本、Markdown 与 HmacSHA256 加签校验。'
+  },
+  {
+    id: 'ani-rss-plugin-discord',
+    name: 'Discord',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: 'Discord Webhook 通知插件，支持纯文本与带番剧封面图的 Embed 富文本卡片。'
+  },
+  {
+    id: 'ani-rss-plugin-ntfy',
+    name: 'ntfy',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: 'ntfy 推送通知插件，支持官方与自托管服务、Token/Basic 鉴权、优先级与标签。'
+  },
+  {
+    id: 'ani-rss-plugin-gotify',
+    name: 'Gotify',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: 'Gotify 自托管推送通知插件，支持 App Token 鉴权与消息优先级。'
+  },
+  {
+    id: 'ani-rss-plugin-pushplus',
+    name: 'PushPlus',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: 'PushPlus（推送加）消息通知插件，支持多种模板、推送渠道与群组编码。'
+  },
+  {
+    id: 'ani-rss-plugin-serverchan-max',
+    name: 'ServerChan Max',
+    type: 'notification',
+    typeLabel: '通知',
+    desc: 'Server酱 Max 通知插件，支持 scx-uid-token 自动路由、Markdown 正文、番剧封面与多标签。'
   },
   {
     id: 'ani-rss-plugin-plex',
@@ -280,10 +336,15 @@ const copyText = async (text, key) => {
   font-family: var(--vp-font-family-mono);
 }
 
-.pcg-type-grid,
-.pcg-official-grid {
+.pcg-type-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.pcg-official-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
 }
 
