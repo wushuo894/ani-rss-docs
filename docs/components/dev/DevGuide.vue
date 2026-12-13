@@ -15,7 +15,7 @@
           <h3>1. 贡献代码流程</h3>
           <p>基于个人 Fork 仓库切出特性分支开发，统一向原项目 <code>test</code> 分支提交 PR。</p>
         </div>
-        <a href="/dev/webui" class="dg-link-btn">第三方 WebUI 开发 →</a>
+        <a href="/dev/plugin" class="dg-link-btn">插件开发指南 →</a>
       </div>
 
       <div class="dg-step-grid">

@@ -30,7 +30,7 @@
         <div class="bbk-box">
           <div class="bbk-box-title">导出设置（ZIP）</div>
           <ul>
-            <li><strong>包含：</strong>全局设置、订阅数据、相关 <code>files</code> 数据、<code>torrents</code> 种子记录。</li>
+            <li><strong>包含：</strong>全局设置、订阅数据、相关 <code>files</code> 数据、<code>torrents</code> 种子记录、<code>plugins</code> 已安装插件。</li>
             <li><strong>不包含：</strong>已下载的视频文件。迁移媒体库需另行拷贝视频目录并更新新环境的下载器地址与路径。</li>
           </ul>
         </div>
@@ -40,13 +40,13 @@
           <ol>
             <li>如需保留现状，先执行一次「导出设置」。</li>
             <li>点击「导入设置」，确认覆盖提示并选择 ZIP 文件。</li>
-            <li>导入后自动重载配置、重启后台任务并刷新页面。</li>
+            <li>导入后自动重载配置、重启后台任务并刷新页面；若备份包包含插件文件，需重启 <code>ani-rss</code> 使插件生效。</li>
           </ol>
         </div>
       </div>
 
       <div class="bbk-warn">
-        <strong>覆盖提醒：</strong>导入会<strong>全量覆盖</strong>现有设置、订阅、种子记录以及账号密码与 API Key（并非合并）。若仅想合并订阅，请在订阅列表使用 <strong>JSON 导入</strong> 并选择「替换现有数据」或「跳过冲突数据」。
+        <strong>覆盖提醒：</strong>导入会<strong>全量覆盖</strong>现有设置、订阅、种子记录、已安装插件以及账号密码与 API Key（并非合并）。若仅想合并订阅，请在订阅列表使用 <strong>JSON 导入</strong> 并选择「替换现有数据」或「跳过冲突数据」。
       </div>
     </div>
   </div>

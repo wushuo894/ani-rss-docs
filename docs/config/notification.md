@@ -6,7 +6,7 @@ import NotificationTemplatePlayground from '../components/notification/Notificat
 
 # 通知
 
-在「设置 → 通知」中可添加多条通知配置，支持多渠道消息推送及下载后的自动处理（刷新媒体库、移动文件、OpenList 上传等）。
+在「设置 → 通知」中可添加多条通知配置，支持多渠道消息推送、下载后的自动处理（刷新媒体库、移动文件、OpenList 上传等），也可通过[插件](/config/plugin)扩展更多通知渠道（如飞书机器人、Plex 媒体库刷新等）。
 
 ## 快速配置
 

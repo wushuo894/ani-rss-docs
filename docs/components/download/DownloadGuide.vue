@@ -5,7 +5,7 @@
       <div class="dl-card-head">
         <div class="dl-head-copy">
           <h3>下载工具支持对比</h3>
-          <p>强烈推荐使用 <strong>qBittorrent</strong>（完整支持全部功能）；OpenList 已移至 <a href="/config/notification#openlist-upload">通知设置 → 上传</a>。</p>
+          <p>强烈推荐使用 <strong>qBittorrent</strong>（完整支持全部功能）；OpenList 已移至 <a href="/config/notification#openlist-upload">通知设置 → 上传</a>，更多下载器（如 Gopeed）可通过 <a href="/config/plugin">插件设置</a> 扩展。</p>
         </div>
         <a href="/config/download/qbittorrent" class="dl-sub-link">qBittorrent 进阶设置 →</a>
       </div>

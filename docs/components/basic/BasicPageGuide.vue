@@ -67,7 +67,7 @@
     <div class="bp-card">
       <div class="bp-card-head">
         <div class="bp-head-copy">
-          <h3>自定义样式、脚本与第三方 WebUI</h3>
+          <h3>自定义样式、脚本与 WebUI 插件</h3>
           <p>仅影响前端展示与交互，不会改动后台订阅、下载或重命名逻辑。</p>
         </div>
       </div>
@@ -103,13 +103,13 @@
 
         <div id="webui" class="bp-custom-item is-wide">
           <div class="bp-custom-top">
-            <strong>第三方 WebUI</strong>
-            <span class="bp-scope is-server">覆盖默认前端</span>
+            <strong>WebUI 插件</strong>
+            <span class="bp-scope is-server">设置 → 插件</span>
           </div>
-          <p>上传第三方静态前端 ZIP 包即可覆盖内置默认界面；支持一键恢复默认前端。</p>
+          <p>第三方 WebUI 已统一迁移至插件体系，可在「设置 → 插件」中浏览、安装或上传 <code>.jar</code> 插件替换默认前端，卸载并重启即可恢复默认界面。</p>
           <div class="bp-link-row">
-            <a href="/dev/webui">第三方 WebUI 制作标准与指南 →</a>
-            <a href="https://zzzwannasleep.github.io/ani-rss-themes/webui" target="_blank" rel="noopener noreferrer">第三方 WebUI 推荐 ↗</a>
+            <a href="/config/plugin">插件设置指南 →</a>
+            <a href="/dev/plugin#webui-plugin">WebUI 插件开发指南 →</a>
           </div>
         </div>
       </div>

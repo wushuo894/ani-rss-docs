@@ -49,13 +49,14 @@ export default defineConfig({
                     {text: '代理设置', link: '/config/proxy'},
                     {text: '安全设置', link: '/config/security'},
                     {text: '通知设置', link: '/config/notification'},
+                    {text: '插件设置', link: '/config/plugin'},
                 ]
             },
             {
                 text: '更多',
                 items: [
                     {text: '开发与编译', link: '/dev/'},
-                    {text: '第三方 WebUI', link: '/dev/webui'},
+                    {text: '插件开发', link: '/dev/plugin'},
                     {text: '常见问题', link: '/faq'},
                     {text: '忘记密码', link: '/change-the-password'},
                     {text: '更新历史', link: '/history'},
@@ -119,14 +120,15 @@ export default defineConfig({
                     },
                     {text: '代理设置', link: '/config/proxy'},
                     {text: '安全设置', link: '/config/security'},
-                    {text: '通知设置', link: '/config/notification'}
+                    {text: '通知设置', link: '/config/notification'},
+                    {text: '插件设置', link: '/config/plugin'}
                 ]
             },
             {
                 text: '参与开发',
                 items: [
                     {text: '开发与编译', link: '/dev/'},
-                    {text: '第三方 WebUI', link: '/dev/webui'},
+                    {text: '插件开发', link: '/dev/plugin'},
                 ]
             },
             {
