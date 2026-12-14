@@ -1,0 +1,7 @@
+/giscus-light.css
+  Access-Control-Allow-Origin: https://giscus.app
+  Cache-Control: public, max-age=3600
+
+/giscus-dark.css
+  Access-Control-Allow-Origin: https://giscus.app
+  Cache-Control: public, max-age=3600

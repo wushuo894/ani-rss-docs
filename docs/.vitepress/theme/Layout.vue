@@ -35,7 +35,7 @@
           reactions-enabled="0"
           emit-metadata="0"
           input-position="bottom"
-          :theme="isDark ? 'noborder_dark' : 'light'"
+          :theme="giscusTheme"
           lang="zh-CN"
         />
       </div>
@@ -46,7 +46,7 @@
 <script setup>
 import Giscus from "@giscus/vue";
 import DefaultTheme from "vitepress/theme";
-import {nextTick, onBeforeUnmount, onMounted, watch} from "vue";
+import {computed, nextTick, onBeforeUnmount, onMounted, watch} from "vue";
 import {inBrowser, useData} from "vitepress";
 import {useWindowScroll, useWindowSize} from "@vueuse/core";
 import {useTheme} from "vuetify";
@@ -58,6 +58,17 @@ const {Layout} = DefaultTheme;
 const vuetifyTheme = useTheme();
 const {width} = useWindowSize();
 const {y} = useWindowScroll();
+
+// 线上 HTTPS 环境加载与文档站风格统一的自定义 Giscus CSS，本地开发回退内置主题避免 iframe 跨域失败
+const resolveGiscusTheme = (dark) => {
+  if (inBrowser && window.location.protocol === 'https:') {
+    const file = dark ? 'giscus-dark.css' : 'giscus-light.css';
+    return `${window.location.origin}/${file}`;
+  }
+  return dark ? 'transparent_dark' : 'light';
+};
+
+const giscusTheme = computed(() => resolveGiscusTheme(isDark.value));
 
 const syncVuetifyTheme = (dark) => {
   const target = dark ? 'aniDark' : 'aniLight';
@@ -95,7 +106,7 @@ watch(isDark, (dark) => {
       ?.shadowRoot?.querySelector("iframe");
 
   iframe?.contentWindow?.postMessage(
-      {giscus: {setConfig: {theme: dark ? "noborder_dark" : "light"}}},
+      {giscus: {setConfig: {theme: resolveGiscusTheme(dark)}}},
       "https://giscus.app"
   );
 });

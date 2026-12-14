@@ -1,0 +1,145 @@
+/*!
+ * ANI-RSS Docs — Giscus 浅色自定义主题
+ * 与文档站暖珊瑚橙红品牌色（#d94e2a）及毛玻璃表面保持一致
+ */
+
+main {
+  --color-prettylights-syntax-comment: #6e7781;
+  --color-prettylights-syntax-constant: #0550ae;
+  --color-prettylights-syntax-entity: #8250df;
+  --color-prettylights-syntax-storage-modifier-import: #24292f;
+  --color-prettylights-syntax-entity-tag: #116329;
+  --color-prettylights-syntax-keyword: #cf222e;
+  --color-prettylights-syntax-string: #0a3069;
+  --color-prettylights-syntax-variable: #953800;
+  --color-prettylights-syntax-markup-heading: #0550ae;
+  --color-prettylights-syntax-markup-italic: #24292f;
+  --color-prettylights-syntax-markup-bold: #24292f;
+  --color-prettylights-syntax-markup-deleted-text: #82071e;
+  --color-prettylights-syntax-markup-deleted-bg: #ffebe9;
+  --color-prettylights-syntax-markup-inserted-text: #116329;
+  --color-prettylights-syntax-markup-inserted-bg: #dafbe1;
+
+  /* 文本层级 */
+  --color-fg-default: #1c1c1e;
+  --color-fg-muted: #52525b;
+  --color-fg-subtle: #71717a;
+
+  /* 表面与透明背景 */
+  --color-canvas-default: transparent;
+  --color-canvas-overlay: rgba(255, 255, 255, 0.96);
+  --color-canvas-inset: rgba(255, 255, 255, 0.72);
+  --color-canvas-subtle: rgba(15, 23, 42, 0.035);
+
+  /* 边框 */
+  --color-border-default: rgba(15, 23, 42, 0.1);
+  --color-border-muted: rgba(15, 23, 42, 0.075);
+  --color-neutral-muted: rgba(15, 23, 42, 0.08);
+  --color-neutral-subtle: rgba(15, 23, 42, 0.04);
+
+  /* 品牌强调色（暖珊瑚橙红） */
+  --color-accent-fg: #d94e2a;
+  --color-accent-emphasis: #d94e2a;
+  --color-accent-muted: rgba(217, 78, 42, 0.35);
+  --color-accent-subtle: rgba(217, 78, 42, 0.1);
+
+  /* 状态色 */
+  --color-success-fg: #15803d;
+  --color-attention-fg: #b45309;
+  --color-attention-muted: rgba(180, 83, 9, 0.35);
+  --color-attention-subtle: rgba(245, 158, 11, 0.12);
+  --color-danger-fg: #dc2626;
+  --color-danger-muted: rgba(220, 38, 38, 0.35);
+  --color-danger-subtle: rgba(220, 38, 38, 0.08);
+
+  /* 按钮体系 */
+  --color-btn-text: #1c1c1e;
+  --color-btn-bg: rgba(255, 255, 255, 0.78);
+  --color-btn-border: rgba(15, 23, 42, 0.12);
+  --color-btn-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --color-btn-inset-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  --color-btn-hover-bg: rgba(255, 255, 255, 0.96);
+  --color-btn-hover-border: rgba(15, 23, 42, 0.18);
+  --color-btn-active-bg: rgba(15, 23, 42, 0.06);
+  --color-btn-active-border: rgba(15, 23, 42, 0.2);
+  --color-btn-selected-bg: rgba(217, 78, 42, 0.1);
+
+  --color-btn-primary-text: #ffffff;
+  --color-btn-primary-bg: #d94e2a;
+  --color-btn-primary-border: rgba(194, 65, 32, 0.3);
+  --color-btn-primary-shadow: 0 2px 8px rgba(217, 78, 42, 0.25);
+  --color-btn-primary-inset-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  --color-btn-primary-hover-bg: #c24120;
+  --color-btn-primary-hover-border: rgba(194, 65, 32, 0.45);
+  --color-btn-primary-selected-bg: #b4391a;
+  --color-btn-primary-selected-shadow: inset 0 1px 0 rgba(0, 0, 0, 0.15);
+  --color-btn-primary-disabled-text: rgba(255, 255, 255, 0.8);
+  --color-btn-primary-disabled-bg: rgba(217, 78, 42, 0.45);
+  --color-btn-primary-disabled-border: transparent;
+
+  --color-action-list-item-default-hover-bg: rgba(15, 23, 42, 0.05);
+  --color-segmented-control-bg: rgba(15, 23, 42, 0.05);
+  --color-segmented-control-button-bg: #ffffff;
+  --color-segmented-control-button-selected-border: rgba(15, 23, 42, 0.12);
+  --color-social-reaction-bg-hover: rgba(15, 23, 42, 0.06);
+  --color-social-reaction-bg-reacted-hover: rgba(217, 78, 42, 0.16);
+  --color-primer-shadow-focus: 0 0 0 3px rgba(217, 78, 42, 0.22);
+  --color-scale-gray-1: #f4f4f5;
+  --color-scale-blue-1: rgba(217, 78, 42, 0.1);
+}
+
+main,
+body {
+  font-family: Inter, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background-color: transparent;
+}
+
+/* 评论卡片与输入框圆角与轻毛玻璃风格 */
+main .gsc-comment-box,
+main .gsc-comment > .color-bg-primary {
+  border-radius: 12px !important;
+  background-color: rgba(255, 255, 255, 0.72) !important;
+  border-color: rgba(15, 23, 42, 0.09) !important;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.035);
+}
+
+main .gsc-comment-box-tabs {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+main .gsc-comment-box-textarea,
+main .gsc-comment-box-preview {
+  border-radius: 9px !important;
+  background-color: rgba(255, 255, 255, 0.85) !important;
+}
+
+main .gsc-comment-box-textarea:focus {
+  border-color: #d94e2a !important;
+  box-shadow: 0 0 0 3px rgba(217, 78, 42, 0.16) !important;
+}
+
+main .gsc-replies {
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+main .gsc-reply-box {
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+main .btn,
+main .gsc-social-reaction-summary-item {
+  border-radius: 8px !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.14s ease;
+}
+
+main .gsc-pagination-loader,
+main .gsc-comments-count > a {
+  color: var(--color-fg-default);
+}
+
+main .gsc-loading-image {
+  background-image: none;
+}
