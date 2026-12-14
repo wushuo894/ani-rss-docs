@@ -2,18 +2,18 @@
 <template>
   <Layout>
     <template #layout-bottom>
-      <AuroraBackground />
-      <SnowfallEffect />
+      <AuroraBackground/>
+      <SnowfallEffect/>
       <Transition name="backtop-fade">
         <v-btn
-          v-show="y > 260"
-          class="ani-backtop"
-          icon="mdi-arrow-up"
-          size="small"
-          variant="flat"
-          aria-label="返回顶部"
-          :style="{ right: `${width > 600 ? 40 : 20}px`, bottom: '40px' }"
-          @click="scrollToTop"
+            v-show="y > 260"
+            class="ani-backtop"
+            icon="mdi-arrow-up"
+            size="small"
+            variant="flat"
+            aria-label="返回顶部"
+            :style="{ right: `${width > 600 ? 40 : 20}px`, bottom: '40px' }"
+            @click="scrollToTop"
         />
       </Transition>
     </template>
@@ -25,19 +25,19 @@
       </div>
       <div style="margin-top: 24px;width: 100%;">
         <Giscus
-          :key="page.filePath"
-          repo="wushuo894/ani-rss-docs"
-          repo-id="R_kgDONKaoJw"
-          category="Polls"
-          category-id="DIC_kwDONKaoJ84Cn0w0"
-          mapping="url"
-          strict="0"
-          reactions-enabled="1"
-          emit-metadata="0"
-          input-position="bottom"
-          :theme="giscusTheme"
-          lang="zh-CN"
-          loading="lazy"
+            :key="page.filePath"
+            repo="wushuo894/ani-rss-docs"
+            repo-id="R_kgDONKaoJw"
+            category="Polls"
+            category-id="DIC_kwDONKaoJ84Cn0w0"
+            mapping="url"
+            strict="0"
+            reactions-enabled="1"
+            emit-metadata="0"
+            input-position="bottom"
+            :theme="giscusTheme"
+            lang="zh-CN"
+            loading="lazy"
         />
       </div>
     </template>
@@ -66,7 +66,7 @@ const resolveGiscusTheme = (dark) => {
     const file = dark ? 'giscus-dark.css' : 'giscus-light.css';
     return `${window.location.origin}/${file}`;
   }
-  return dark ? 'transparent_dark' : 'light';
+  return dark ? 'dark' : 'light';
 };
 
 const giscusTheme = computed(() => resolveGiscusTheme(isDark.value));
