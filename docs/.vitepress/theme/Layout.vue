@@ -32,7 +32,7 @@
           category-id="DIC_kwDONKaoJ84Cn0w0"
           mapping="url"
           strict="0"
-          reactions-enabled="0"
+          reactions-enabled="1"
           emit-metadata="0"
           input-position="bottom"
           :theme="giscusTheme"
