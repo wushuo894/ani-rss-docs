@@ -37,6 +37,7 @@
           input-position="bottom"
           :theme="giscusTheme"
           lang="zh-CN"
+          loading="lazy"
         />
       </div>
     </template>
