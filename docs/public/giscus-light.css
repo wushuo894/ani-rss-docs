@@ -73,8 +73,8 @@ main {
 
   --color-canvas-default: transparent;
   --color-canvas-overlay: rgb(255 255 255 / 96%);
-  --color-canvas-inset: rgb(255 255 255 / 72%);
-  --color-canvas-subtle: rgba(var(--bg-default), 0.78);
+  --color-canvas-inset: transparent;
+  --color-canvas-subtle: transparent;
 
   --color-border-default: rgb(15 23 42 / 10%);
   --color-border-muted: rgb(15 23 42 / 8%);
@@ -102,10 +102,6 @@ main {
   --color-social-reaction-bg-reacted-hover: var(--color-scale-blue-1);
 }
 
-main .pagination-loader-container {
-  background-image: url("https://github.com/images/modules/pulls/progressive-disclosure-line.svg");
-}
-
 main .gsc-loading-image {
   background-image: url("https://github.githubassets.com/images/mona-loading-default.gif");
 }
@@ -116,4 +112,15 @@ main .gsc-loading-image {
 
 .gsc-comment:not(.gsc-reply-box) .gsc-replies {
   border-radius: unset;
+}
+
+/* 透明画布下激活 Tab 无法遮盖底部边框，统一隐藏 Tab 栏底线避免穿透割裂 */
+main .gsc-comment-box-tabs {
+  border-bottom-color: transparent;
+}
+
+main .gsc-comment-box-tabs .color-border-primary {
+  border-color: transparent;
+  border-bottom: 2px solid var(--color-accent-emphasis);
+  border-radius: 0;
 }
