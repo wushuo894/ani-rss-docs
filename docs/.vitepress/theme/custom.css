@@ -363,12 +363,12 @@ html:not(.dark) .dark-only {
     padding: var(--ani-doc-card-padding);
     border: 1px solid var(--ani-border);
     border-radius: var(--ani-doc-card-radius);
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: rgba(255, 255, 255, 0.56);
     backdrop-filter: blur(14px) saturate(140%);
     -webkit-backdrop-filter: blur(14px) saturate(140%);
     box-shadow: var(--ani-shadow);
 }
 
 html.dark .ani-giscus-card {
-    background-color: rgba(22, 25, 32, 0.78);
+    background-color: rgba(22, 25, 32, 0.48);
 }

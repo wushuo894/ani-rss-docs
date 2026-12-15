@@ -73,8 +73,8 @@ main {
 
   --color-canvas-default: transparent;
   --color-canvas-overlay: rgb(255 255 255 / 96%);
-  --color-canvas-inset: rgb(255 255 255 / 92%);
-  --color-canvas-subtle: rgb(243 245 248 / 78%);
+  --color-canvas-inset: rgb(255 255 255 / 58%);
+  --color-canvas-subtle: rgb(243 245 248 / 45%);
 
   --color-border-default: rgb(15 23 42 / 12%);
   --color-border-muted: rgb(15 23 42 / 8%);
