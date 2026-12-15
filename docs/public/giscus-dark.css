@@ -73,10 +73,10 @@ main {
 
   --color-canvas-default: transparent;
   --color-canvas-overlay: rgba(var(--bg-default), 0.96);
-  --color-canvas-inset: transparent;
-  --color-canvas-subtle: transparent;
+  --color-canvas-inset: rgb(14 17 23 / 82%);
+  --color-canvas-subtle: rgb(255 255 255 / 5%);
 
-  --color-border-default: rgb(255 255 255 / 10%);
+  --color-border-default: rgb(255 255 255 / 12%);
   --color-border-muted: rgb(255 255 255 / 8%);
   --color-neutral-muted: rgb(255 255 255 / 12%);
 
@@ -114,12 +114,14 @@ main .gsc-loading-image {
   border-radius: unset;
 }
 
-/* 透明画布下激活 Tab 无法遮盖底部边框，统一隐藏 Tab 栏底线避免穿透割裂 */
+/* 透明画布下激活 Tab 无法遮盖底部边框，统一采用底栏强调条避免色块断层 */
 main .gsc-comment-box-tabs {
-  border-bottom-color: transparent;
+  background-color: transparent;
+  border-bottom-color: var(--color-border-muted);
 }
 
 main .gsc-comment-box-tabs .color-border-primary {
+  background-color: transparent;
   border-color: transparent;
   border-bottom: 2px solid var(--color-accent-emphasis);
   border-radius: 0;

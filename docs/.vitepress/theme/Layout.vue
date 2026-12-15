@@ -23,7 +23,7 @@
         <a href="https://github.com/wushuo894/ani-rss" target="_blank" rel="noopener noreferrer">GitHub</a>
         上点个 Star 支持持续维护！
       </div>
-      <div style="margin-top: 24px;width: 100%;">
+      <div class="ani-giscus-card">
         <Giscus
             :key="page.filePath"
             repo="wushuo894/ani-rss-docs"

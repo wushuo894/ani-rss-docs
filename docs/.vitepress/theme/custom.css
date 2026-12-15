@@ -355,3 +355,20 @@ html:not(.dark) .dark-only {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+
+/* 文档底部 Giscus 评论区毛玻璃容器，提升可读性与层次感 */
+.ani-giscus-card {
+    margin-top: 24px;
+    width: 100%;
+    padding: var(--ani-doc-card-padding);
+    border: 1px solid var(--ani-border);
+    border-radius: var(--ani-doc-card-radius);
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    box-shadow: var(--ani-shadow);
+}
+
+html.dark .ani-giscus-card {
+    background-color: rgba(22, 25, 32, 0.78);
+}
