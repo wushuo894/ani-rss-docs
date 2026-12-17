@@ -100,7 +100,7 @@
     <div class="bo-card">
       <div class="bo-card-head">
         <h3>系统与维护设置</h3>
-        <p>日志留存、自动更新、调试排错、缓存清理与 JVM 诊断入口。</p>
+        <p>日志留存、手动更新、调试排错、缓存清理与 JVM 诊断入口。</p>
       </div>
 
       <div class="bo-kv-list">
@@ -109,8 +109,8 @@
           <span class="bo-kv-v">支持选择 <code>128</code> / <code>256</code> / <code>512</code> 条上限，超出后自动清理旧日志。</span>
         </div>
         <div class="bo-kv-row">
-          <span class="bo-kv-k">自动更新</span>
-          <span class="bo-kv-v">每天 <code>06:00</code> 自动检查并升级；<strong>仅更新小版本号</strong>（如 <code>1.2.x</code>），不会跨主版本升级。</span>
+          <span class="bo-kv-k">程序更新</span>
+          <span class="bo-kv-v">前往 <strong>设置 → 关于</strong> 检查并安装更新。</span>
         </div>
         <div class="bo-kv-row">
           <span class="bo-kv-k">调试模式</span>
