@@ -80,7 +80,7 @@
           </div>
           <p>内置在线主题库，支持按标签筛选、搜索、查看作者并一键切换主题（无需手动复制粘贴 CSS）；也支持随时恢复默认主题。</p>
           <div class="bp-link-row">
-            <a href="https://github.com/wushuo894/ani-rss-css" target="_blank" rel="noopener noreferrer">官方主题仓库 ↗</a>
+            <a href="https://github.com/wushuo894/ani-rss-themes" target="_blank" rel="noopener noreferrer">官方主题仓库 ↗</a>
             <a href="https://zzzwannasleep.github.io/ani-rss-themes" target="_blank" rel="noopener noreferrer">社区主题站 ↗</a>
           </div>
         </div>

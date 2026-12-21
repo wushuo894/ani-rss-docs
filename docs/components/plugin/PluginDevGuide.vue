@@ -51,7 +51,7 @@
       </div>
 
       <div class="pdg-link-bar">
-        <a href="https://github.com/wushuo894/ani-rss-plugin" target="_blank" rel="noopener noreferrer" class="pdg-link-btn">官方插件示例仓库 ↗</a>
+        <a href="https://github.com/wushuo894/ani-rss-plugins" target="_blank" rel="noopener noreferrer" class="pdg-link-btn">官方插件示例仓库 ↗</a>
         <a href="/config/plugin" class="pdg-link-btn">用户插件设置指南 →</a>
       </div>
     </div>
@@ -222,7 +222,7 @@
         </div>
 
         <div class="pdg-note">
-          完整参考实现：<a href="https://github.com/wushuo894/ani-rss-plugin/tree/main/ani-rss-plugin-gopeed" target="_blank" rel="noopener noreferrer">ani-rss-plugin-gopeed ↗</a>
+          完整参考实现：<a href="https://github.com/wushuo894/ani-rss-plugins/tree/main/ani-rss-plugin-gopeed" target="_blank" rel="noopener noreferrer">ani-rss-plugin-gopeed ↗</a>
         </div>
       </div>
 
@@ -258,8 +258,8 @@
         </div>
 
         <div class="pdg-note">
-          完整参考实现：<a href="https://github.com/wushuo894/ani-rss-plugin/tree/main/ani-rss-plugin-feishu" target="_blank" rel="noopener noreferrer">ani-rss-plugin-feishu ↗</a>、
-          <a href="https://github.com/wushuo894/ani-rss-plugin/tree/main/ani-rss-plugin-plex" target="_blank" rel="noopener noreferrer">ani-rss-plugin-plex ↗</a>
+          完整参考实现：<a href="https://github.com/wushuo894/ani-rss-plugins/tree/main/ani-rss-plugin-feishu" target="_blank" rel="noopener noreferrer">ani-rss-plugin-feishu ↗</a>、
+          <a href="https://github.com/wushuo894/ani-rss-plugins/tree/main/ani-rss-plugin-plex" target="_blank" rel="noopener noreferrer">ani-rss-plugin-plex ↗</a>
         </div>
       </div>
 
@@ -306,9 +306,9 @@
       <div class="pdg-card-head">
         <div class="pdg-head-copy">
           <h3>4. 发布与提交至官方插件源</h3>
-          <p>合并进 <code>ani-rss-plugin-source</code> 后，所有用户均可直接在「设置 → 插件」搜索安装与一键更新。</p>
+          <p>合并进 <code>ani-rss-plugins-sources</code> 后，所有用户均可直接在「设置 → 插件」搜索安装与一键更新。</p>
         </div>
-        <a href="https://github.com/wushuo894/ani-rss-plugin-source" target="_blank" rel="noopener noreferrer" class="pdg-link-btn">插件源仓库 ↗</a>
+        <a href="https://github.com/wushuo894/ani-rss-plugins-sources" target="_blank" rel="noopener noreferrer" class="pdg-link-btn">插件源仓库 ↗</a>
       </div>
 
       <div class="pdg-step-grid">
@@ -481,7 +481,7 @@ const webuiApis = [
 
 const publishSteps = [
   {title: '发布 GitHub Release', desc: '上传与 <code>plugin.json</code> 中 <code>filename</code> 完全同名的 <code>.jar</code> 附件'},
-  {title: '编辑 plugins.json', desc: 'Fork <code>ani-rss-plugin-source</code> 并在 <code>plugins</code> 数组中新增条目'},
+  {title: '编辑 plugins.json', desc: 'Fork <code>ani-rss-plugins-sources</code> 并在 <code>plugins</code> 数组中新增条目'},
   {title: '本地校验索引', desc: '运行 <code>node scripts/validate.mjs</code> 确认必填字段与版本号合法'},
   {title: '提交 Pull Request', desc: '等待 GitHub Actions 自动校验通过并合并后，所有用户即可在线安装'}
 ]

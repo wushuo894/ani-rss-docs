@@ -83,8 +83,8 @@
           <p>官方插件源码维护在 GitHub 聚合仓库，并同步收录至插件源供一键安装。</p>
         </div>
         <div class="pcg-head-links">
-          <a href="https://github.com/wushuo894/ani-rss-plugin" target="_blank" rel="noopener noreferrer" class="pcg-head-link">官方插件仓库 ↗</a>
-          <a href="https://github.com/wushuo894/ani-rss-plugin-source" target="_blank" rel="noopener noreferrer" class="pcg-head-link">插件源仓库 ↗</a>
+          <a href="https://github.com/wushuo894/ani-rss-plugins" target="_blank" rel="noopener noreferrer" class="pcg-head-link">官方插件仓库 ↗</a>
+          <a href="https://github.com/wushuo894/ani-rss-plugins-sources" target="_blank" rel="noopener noreferrer" class="pcg-head-link">插件源仓库 ↗</a>
         </div>
       </div>
 
@@ -126,7 +126,7 @@
 <script setup>
 import {ref} from 'vue'
 
-const sourceUrl = 'https://ani-rss-plugin-source.wushuo.top/plugins.json'
+const sourceUrl = 'https://ani-rss-plugins-sources.wushuo.top/plugins.json'
 const copiedKey = ref('')
 
 const pluginTypes = [
