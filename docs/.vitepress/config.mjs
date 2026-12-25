@@ -242,7 +242,7 @@ export default defineConfig({
     transformHead(context) {
         const {title, description, head, pageData} = context;
         const site_name = "ANI-RSS"
-        const image = `${SITE_URL}/ani-rss.webp`
+        const image = `${SITE_URL}/og-cover.png`
 
         // 根据页面相对路径生成规范 URL（适配 cleanUrls）
         const rel = (pageData?.relativePath || '')
@@ -260,8 +260,8 @@ export default defineConfig({
             ["meta", {property: "og:url", content: pageUrl}],
             ["meta", {property: "og:site_name", content: site_name}],
             ["meta", {property: "og:image", content: image}],
-            ["meta", {property: "og:image:width", content: "1280"}],
-            ["meta", {property: "og:image:height", content: "640"}],
+            ["meta", {property: "og:image:width", content: "1200"}],
+            ["meta", {property: "og:image:height", content: "630"}],
             ["meta", {property: "og:locale", content: "zh_CN"}],
 
             // Twitter Cards
